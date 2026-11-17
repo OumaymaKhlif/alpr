@@ -1,0 +1,30 @@
+# Environnement
+.venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Données et poids (trop lourds pour Git)
+data/raw/*
+data/processed/*
+data/synthetic/*
+!data/**/.gitkeep
+models/weights/*
+!models/weights/.gitkeep
+*.pt
+*.onnx
+runs/
+
+# Résultats volumineux
+results/figures/*.mp4
+results/figures/*.avi
+
+# Secrets
+kaggle.json
+.env
+
+# OS / IDE
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

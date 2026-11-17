@@ -1,0 +1,32 @@
+# PyTorch s'installe À PART, avant ce fichier (version GPU CUDA 12.6) :
+#   pip install torch==2.14.1 torchvision==0.29.1 --index-url https://download.pytorch.org/whl/cu126
+# Sans GPU NVIDIA : pip install torch==2.14.1 torchvision==0.29.1
+#
+# Puis : pip install -r requirements.txt
+
+# Détection (YOLO) + suivi vidéo
+ultralytics==8.4.215
+lap==0.5.14
+
+# Vision / traitement d'image
+opencv-contrib-python==5.0.0.93
+scikit-image==0.26.0
+albumentations==2.0.8
+pillow==13.0.0
+numpy==2.5.4
+
+# Données, métriques, figures
+pandas==3.1.1
+scikit-learn==1.9.1
+matplotlib==3.11.2
+seaborn==0.13.2
+tqdm==4.70.1
+pyyaml==6.0.3
+
+# Téléchargement des datasets
+kaggle==2.2.5
+
+# Interface + notebooks
+streamlit==1.67.0
+jupyter==1.1.1
+ipykernel==7.4.0
