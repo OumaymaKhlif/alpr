@@ -1,4 +1,4 @@
-# PyTorch s'installe À PART, avant ce fichier (version GPU CUDA 12.6) :
+﻿# PyTorch s'installe À PART, avant ce fichier (version GPU CUDA 12.6) :
 #   pip install torch==2.14.1 torchvision==0.29.1 --index-url https://download.pytorch.org/whl/cu126
 # Sans GPU NVIDIA : pip install torch==2.14.1 torchvision==0.29.1
 #
@@ -25,6 +25,7 @@ pyyaml==6.0.3
 
 # Téléchargement des datasets
 kaggle==2.2.5
+kagglehub==1.0.3
 
 # Interface + notebooks
 streamlit==1.67.0
