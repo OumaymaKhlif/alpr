@@ -28,3 +28,7 @@ kaggle.json
 Thumbs.db
 .vscode/
 .idea/
+
+# Logs
+*.log
+data/colab/
