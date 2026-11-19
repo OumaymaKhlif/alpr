@@ -1,0 +1,5 @@
+config,couverture_pct,plaques_perdues,images_tournees,vehicules_par_image,zone_recherche_pct,fps
+baseline (YOLO seul),98.31,12,0,2.11,50.45,30.27
++ marge,98.59,10,0,2.11,58.7,30.72
++ orientation auto,99.72,2,10,2.16,50.33,29.52
++ orientation auto + marge (final),100.0,0,10,2.16,58.56,29.37

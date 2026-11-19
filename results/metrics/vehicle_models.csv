@@ -1,0 +1,4 @@
+config,couverture_pct,plaques_perdues,images_tournees,vehicules_par_image,zone_recherche_pct,fps
+yolo11n.pt,98.73,9,9,2.0,58.55,25.43
+yolo11s.pt,100.0,0,10,2.16,58.56,29.05
+yolo11m.pt,100.0,0,9,2.26,58.64,24.56
