@@ -1,0 +1,16 @@
+degradation,methode,couverture_pct,conf,psnr,ssim,ms
+propre,aucune,100.0,0.906,60.0,1.0,22.627
+propre,fixe,100.0,0.898,20.746,0.866,984.322
+propre,adaptative,100.0,0.905,55.559,0.982,58.42
+nuit,aucune,92.254,0.768,7.795,0.16,20.326
+nuit,fixe,90.845,0.708,14.606,0.395,981.785
+nuit,adaptative,94.366,0.728,14.018,0.483,961.145
+bruit,aucune,96.479,0.834,20.611,0.3,20.498
+bruit,fixe,98.592,0.87,18.489,0.461,1004.23
+bruit,adaptative,98.592,0.873,25.962,0.612,960.512
+contraste,aucune,100.0,0.889,14.943,0.709,20.847
+contraste,fixe,100.0,0.882,16.155,0.753,996.604
+contraste,adaptative,100.0,0.902,16.654,0.85,44.593
+surexposé,aucune,100.0,0.897,11.268,0.737,20.601
+surexposé,fixe,100.0,0.891,19.355,0.82,1001.425
+surexposé,adaptative,100.0,0.896,18.781,0.833,86.362

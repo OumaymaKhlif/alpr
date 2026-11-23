@@ -44,7 +44,10 @@ def side_by_side(images: list[np.ndarray], titles: list[str], height: int = 360)
         w = round(img.shape[1] * height / img.shape[0])
         tile = cv2.resize(img, (w, height), interpolation=cv2.INTER_AREA)
         bar = np.full((32, w, 3), PAPER, np.uint8)
-        cv2.putText(bar, title, (10, 22), cv2.FONT_HERSHEY_SIMPLEX, 0.55, INK, 1, cv2.LINE_AA)
+        scale = 0.55  # réduit si le titre dépasse la vignette (photos en portrait)
+        while scale > 0.3 and cv2.getTextSize(title, cv2.FONT_HERSHEY_SIMPLEX, scale, 1)[0][0] > w - 16:
+            scale -= 0.05
+        cv2.putText(bar, title, (8, 22), cv2.FONT_HERSHEY_SIMPLEX, scale, INK, 1, cv2.LINE_AA)
         tiles.append(np.vstack([bar, tile]))
         tiles.append(np.full((height + 32, 8, 3), PAPER, np.uint8))
     return np.hstack(tiles[:-1])
