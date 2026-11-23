@@ -32,6 +32,18 @@ Sans GPU NVIDIA, remplacer la 3e commande par `pip install torch==2.14.1 torchvi
 > PC portable : brancher le chargeur et mettre Windows en mode « Performances optimales »
 > avant d'entraîner ou de mesurer les FPS. Sur batterie, le GPU est bridé (environ 10 FPS au lieu de 80+).
 
+## Données et modèles (non versionnés dans Git)
+
+```powershell
+python scripts/download_datasets.py      # dataset tunisien (sans compte Kaggle)
+python scripts/explore_tn_dataset.py     # statistiques -> results/metrics/tn_dataset_boxes.csv
+python scripts/build_plate_dataset.py    # découpes voiture -> plaque, format YOLO
+```
+
+- Les poids YOLO11 COCO (`yolo11n/s/m.pt`) se téléchargent automatiquement au premier lancement.
+- Les poids entraînés (`plate_*.pt`) sont partagés via Google Drive (`MyDrive/ALPR/`)
+  et vont dans `models/weights/`.
+
 ## Structure
 
 | Dossier | Contenu |
