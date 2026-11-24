@@ -33,3 +33,6 @@ Thumbs.db
 # Logs
 *.log
 data/colab/
+
+# Notes personnelles (non partagées)
+notes_personnelles/
