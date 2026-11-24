@@ -1,0 +1,270 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>alpr·tn</title>
+<style>
+  :root {
+    --bg: #f6f5f2;
+    --surface: #ffffff;
+    --surface-2: #efeee9;
+    --line: #e2e0da;
+    --ink: #1d1d1b;
+    --ink-2: #5d5c57;
+    --ink-3: #96948d;
+    --accent: #2f6d8f;
+    --accent-soft: #e4eef3;
+    --radius: 14px;
+    --shadow: 0 1px 2px rgba(20, 20, 18, .04), 0 8px 24px rgba(20, 20, 18, .05);
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #121211; --surface: #1a1a19; --surface-2: #222220; --line: #2e2e2b;
+      --ink: #ecebe7; --ink-2: #a9a8a2; --ink-3: #6f6e69;
+      --accent: #7fb3cf; --accent-soft: #1e2a31;
+      --shadow: 0 1px 2px rgba(0, 0, 0, .3), 0 8px 24px rgba(0, 0, 0, .25);
+    }
+  }
+  * { box-sizing: border-box; }
+  html { -webkit-text-size-adjust: 100%; }
+  body {
+    margin: 0; background: var(--bg); color: var(--ink);
+    font: 15px/1.55 Inter, "Segoe UI", system-ui, -apple-system, sans-serif;
+    -webkit-font-smoothing: antialiased;
+  }
+  .wrap { max-width: 1080px; margin: 0 auto; padding: 0 24px; }
+
+  /* En-tête */
+  header { border-bottom: 1px solid var(--line); background: color-mix(in srgb, var(--bg) 85%, transparent);
+           position: sticky; top: 0; backdrop-filter: blur(10px); z-index: 5; }
+  header .wrap { display: flex; align-items: center; justify-content: space-between; height: 60px; }
+  .brand { font-weight: 650; letter-spacing: -.02em; font-size: 17px; }
+  .brand span { color: var(--accent); }
+  .brand small { font-weight: 400; color: var(--ink-3); margin-left: 12px; font-size: 13px; letter-spacing: 0; }
+  .modes { display: flex; gap: 4px; background: var(--surface-2); padding: 3px; border-radius: 999px; }
+  .modes button { border: 0; background: none; color: var(--ink-2); font: inherit; font-size: 13px;
+                  padding: 5px 14px; border-radius: 999px; cursor: pointer; }
+  .modes button.on { background: var(--surface); color: var(--ink); box-shadow: var(--shadow); }
+  .modes button:disabled { cursor: not-allowed; color: var(--ink-3); }
+
+  /* Introduction + dépôt */
+  .intro { padding: 56px 0 28px; }
+  h1 { font-size: 34px; line-height: 1.15; letter-spacing: -.03em; margin: 0 0 10px; font-weight: 650; }
+  .lead { color: var(--ink-2); max-width: 620px; margin: 0; }
+  .drop {
+    margin-top: 28px; border: 1.5px dashed var(--line); border-radius: var(--radius); background: var(--surface);
+    padding: 34px; display: flex; align-items: center; justify-content: space-between; gap: 24px; transition: .15s;
+  }
+  .drop.over { border-color: var(--accent); background: var(--accent-soft); }
+  .drop p { margin: 0; color: var(--ink-2); }
+  .drop strong { color: var(--ink); font-weight: 600; }
+  .btn { border: 0; background: var(--ink); color: var(--bg); font: inherit; font-weight: 550; font-size: 14px;
+         padding: 10px 18px; border-radius: 10px; cursor: pointer; white-space: nowrap; }
+  .btn:hover { opacity: .88; }
+  .samples-head { display: flex; justify-content: space-between; align-items: baseline; margin: 30px 0 12px; }
+  .label { font-size: 12px; text-transform: uppercase; letter-spacing: .08em; color: var(--ink-3); font-weight: 600; }
+  .samples { display: grid; grid-template-columns: repeat(6, 1fr); gap: 10px; }
+  .samples img { width: 100%; aspect-ratio: 4/3; object-fit: cover; border-radius: 10px; cursor: pointer;
+                 border: 1px solid var(--line); transition: .15s; display: block; }
+  .samples img:hover { transform: translateY(-2px); box-shadow: var(--shadow); }
+
+  /* Résumé */
+  .summary { scroll-margin-top: 80px; display: none; margin: 40px 0 8px; padding: 18px 22px; background: var(--surface);
+             border: 1px solid var(--line); border-radius: var(--radius); gap: 36px; flex-wrap: wrap; }
+  .summary.show { display: flex; }
+  .stat .v { font-size: 22px; font-weight: 620; letter-spacing: -.02em; }
+  .stat .k { font-size: 12.5px; color: var(--ink-3); }
+
+  /* Étapes */
+  .pipeline { position: relative; margin: 24px 0 80px; }
+  .stage { display: grid; grid-template-columns: 56px 1fr; gap: 0 18px; position: relative; padding-bottom: 26px; }
+  .stage:not(:last-child)::before { content: ""; position: absolute; left: 27px; top: 44px; bottom: 0;
+                                    width: 1px; background: var(--line); }
+  .num { width: 56px; height: 44px; display: grid; place-items: center; font-size: 13px; font-weight: 600;
+         color: var(--ink-2); background: var(--surface); border: 1px solid var(--line); border-radius: 12px;
+         font-variant-numeric: tabular-nums; }
+  .stage.done .num { color: var(--accent); border-color: color-mix(in srgb, var(--accent) 40%, var(--line)); }
+  .card { background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius);
+          box-shadow: var(--shadow); overflow: hidden; }
+  .card-head { padding: 14px 20px; display: flex; justify-content: space-between; align-items: center; gap: 16px;
+               border-bottom: 1px solid var(--line); flex-wrap: wrap; }
+  .card-head h2 { font-size: 16px; margin: 0; font-weight: 620; letter-spacing: -.01em; }
+  .card-head p { margin: 2px 0 0; font-size: 13px; color: var(--ink-3); }
+  .card-body { padding: 18px 20px 20px; }
+  .card-body img { width: 100%; max-height: 520px; object-fit: contain; display: block; border-radius: 10px;
+                   background: var(--surface-2); }
+  .pair img { max-height: 360px; }
+  .chips { display: flex; gap: 6px; flex-wrap: wrap; }
+  .chip { font-size: 12.5px; padding: 3px 10px; border-radius: 999px; background: var(--surface-2); color: var(--ink-2);
+          white-space: nowrap; }
+  .chip.accent { background: var(--accent-soft); color: var(--accent); }
+  .pair { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
+  .cap { font-size: 12.5px; color: var(--ink-3); margin: 8px 2px 0; }
+  .plate { display: grid; grid-template-columns: 1.4fr 1fr; gap: 14px; align-items: start; }
+  .plate + .plate { margin-top: 18px; padding-top: 18px; border-top: 1px solid var(--line); }
+  .plate .crop { background: #111; border-radius: 10px; padding: 10px; }
+  .plate .crop img { image-rendering: auto; border-radius: 6px; }
+  .meta { margin-top: 10px; display: grid; grid-template-columns: auto 1fr; gap: 4px 14px; font-size: 13px; }
+  .meta dt { color: var(--ink-3); } .meta dd { margin: 0; font-variant-numeric: tabular-nums; }
+  .stage.todo .card { box-shadow: none; background: transparent; border-style: dashed; }
+  .stage.todo h2, .stage.todo .num { color: var(--ink-3); }
+  .empty { color: var(--ink-3); font-size: 14px; margin: 0; }
+
+  .loading { display: none; align-items: center; gap: 12px; color: var(--ink-2); margin: 40px 0; }
+  .loading.show { display: flex; }
+  .spin { width: 18px; height: 18px; border: 2px solid var(--line); border-top-color: var(--accent);
+          border-radius: 50%; animation: s .8s linear infinite; }
+  @keyframes s { to { transform: rotate(360deg); } }
+  .error { display: none; margin: 30px 0; padding: 14px 18px; border-radius: 12px; background: var(--surface);
+           border: 1px solid var(--line); color: var(--ink); }
+  .error.show { display: block; }
+  footer { border-top: 1px solid var(--line); color: var(--ink-3); font-size: 13px; padding: 22px 0 40px; }
+
+  @media (max-width: 760px) {
+    .wrap { padding: 0 16px; }
+    h1 { font-size: 26px; }
+    .brand small { display: none; }
+    .drop { flex-direction: column; align-items: flex-start; padding: 22px; }
+    .samples { grid-template-columns: repeat(3, 1fr); }
+    .pair, .plate { grid-template-columns: 1fr; }
+    .stage { grid-template-columns: 1fr; }
+    .stage .num { margin-bottom: 8px; }
+    .stage:not(:last-child)::before { display: none; }
+  }
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap">
+    <div class="brand">alpr<span>·</span>tn <small>Reconnaissance de plaques tunisiennes</small></div>
+    <div class="modes" role="tablist">
+      <button class="on">Photo</button>
+      <button disabled title="Bientôt">Vidéo</button>
+    </div>
+  </div>
+</header>
+
+<main class="wrap">
+  <section class="intro">
+    <h1>Chaque étape, visible.</h1>
+    <p class="lead">Dépose une photo de voiture : le système améliore l'image, détecte les véhicules,
+      puis localise la plaque dans chacun d'eux. Les étapes suivantes s'ajouteront au fil du projet.</p>
+
+    <label class="drop" id="drop">
+      <p><strong>Glisse une image ici</strong><br>ou choisis un fichier JPG / PNG</p>
+      <span class="btn">Choisir une image</span>
+      <input type="file" id="file" accept="image/*" hidden>
+    </label>
+
+    <div class="samples-head">
+      <span class="label">Ou essaie une image de test</span>
+      <span class="label" style="text-transform:none;letter-spacing:0;font-weight:400">jamais vues à l'entraînement</span>
+    </div>
+    <div class="samples" id="samples"></div>
+  </section>
+
+  <div class="loading" id="loading"><div class="spin"></div>Analyse en cours…</div>
+  <div class="error" id="error"></div>
+
+  <div class="summary" id="summary"></div>
+  <section class="pipeline" id="pipeline"></section>
+</main>
+
+<footer><div class="wrap">Projet Vision par ordinateur · FSS · 2026-2027</div></footer>
+
+<script>
+const $ = (s) => document.querySelector(s);
+const esc = (s) => String(s).replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
+const pct = (x) => Math.round(x * 100) + " %";
+
+function stage(n, title, sub, body, state = "done", chips = "") {
+  return `<div class="stage ${state}">
+    <div class="num">${String(n).padStart(2, "0")}</div>
+    <div class="card">
+      <div class="card-head"><div><h2>${title}</h2><p>${sub}</p></div><div class="chips">${chips}</div></div>
+      ${body ? `<div class="card-body">${body}</div>` : ""}
+    </div></div>`;
+}
+
+function render(r) {
+  const s = r.stages, e = s.enhancement, v = s.vehicles;
+  const total = Object.values(r.timings_ms).reduce((a, b) => a + b, 0);
+  $("#summary").innerHTML = `
+    <div class="stat"><div class="v">${v.items.length}</div><div class="k">véhicule(s)</div></div>
+    <div class="stat"><div class="v">${s.plates.length}</div><div class="k">plaque(s)</div></div>
+    <div class="stat"><div class="v">${total} ms</div><div class="k">temps total</div></div>
+    <div class="stat"><div class="v">${esc(r.size)}</div><div class="k">résolution traitée</div></div>`;
+  $("#summary").classList.add("show");
+
+  const d = e.diagnosis;
+  const plates = s.plates.length ? s.plates.map((p) => `
+    <div class="plate">
+      <div><img src="${p.vehicle_image}" alt="Véhicule ${p.index}"><p class="cap">Plaque localisée dans le véhicule ${p.index}</p></div>
+      <div>
+        <div class="crop"><img src="${p.plate_image}" alt="Plaque ${p.index}"></div>
+        <dl class="meta">
+          <dt>Confiance</dt><dd>${pct(p.confidence)}</dd>
+          <dt>Véhicule</dt><dd>${esc(p.vehicle)} · ${pct(p.vehicle_confidence)}</dd>
+          <dt>Taille</dt><dd>${esc(p.size)}</dd>
+        </dl>
+      </div>
+    </div>`).join("") : `<p class="empty">Aucune plaque trouvée dans les véhicules détectés.</p>`;
+
+  $("#pipeline").innerHTML = [
+    stage(1, "Entrée", "Image reçue", `<img src="${s.input}" alt="Entrée">`),
+    stage(2, "Amélioration", "Diagnostic puis traitement adaptatif",
+      `<div class="pair">
+         <div><img src="${s.input}" alt="Avant"><p class="cap">Avant</p></div>
+         <div><img src="${e.image}" alt="Après"><p class="cap">Après · ${e.applied.map(esc).join(" + ")}</p></div>
+       </div>`, "done",
+      `<span class="chip">luminance ${d.luminance}</span><span class="chip">contraste ${d.contraste}</span>
+       <span class="chip">bruit ${d.bruit}</span><span class="chip accent">${r.timings_ms.amelioration} ms</span>`),
+    stage(3, "Véhicules", v.rotation ? `Image redressée de ${v.rotation}° automatiquement` : "YOLO11s · voiture, moto, bus, camion",
+      `<img src="${v.image}" alt="Véhicules">`, "done",
+      v.items.map((x) => `<span class="chip">${esc(x.type)} ${pct(x.confidence)}</span>`).join("")),
+    stage(4, "Plaques", "Détectées dans chaque véhicule (cascade)", plates, "done",
+      `<span class="chip accent">${r.timings_ms.detection} ms véhicules + plaques</span>`),
+    stage(5, "Redressement", "4 coins + homographie · à venir", "", "todo"),
+    stage(6, "Lecture", "OCR + format tunisien · à venir", "", "todo"),
+  ].join("");
+  $("#summary").scrollIntoView({ behavior: "smooth", block: "start" });
+}
+
+async function analyze(blob) {
+  $("#error").classList.remove("show");
+  $("#summary").classList.remove("show");
+  $("#pipeline").innerHTML = "";
+  $("#loading").classList.add("show");
+  try {
+    const fd = new FormData();
+    fd.append("file", blob, "image.jpg");
+    const res = await fetch("/api/analyze", { method: "POST", body: fd });
+    if (!res.ok) throw new Error((await res.json().catch(() => ({}))).detail || `Erreur ${res.status}`);
+    const data = await res.json();
+    $("#loading").classList.remove("show");  // avant render : évite un décalage pendant le défilement
+    render(data);
+  } catch (err) {
+    $("#error").textContent = "L'analyse a échoué : " + err.message;
+    $("#error").classList.add("show");
+  } finally {
+    $("#loading").classList.remove("show");
+  }
+}
+
+$("#file").addEventListener("change", (e) => e.target.files[0] && analyze(e.target.files[0]));
+const drop = $("#drop");
+["dragenter", "dragover"].forEach((t) => drop.addEventListener(t, (e) => { e.preventDefault(); drop.classList.add("over"); }));
+["dragleave", "drop"].forEach((t) => drop.addEventListener(t, (e) => { e.preventDefault(); drop.classList.remove("over"); }));
+drop.addEventListener("drop", (e) => e.dataTransfer.files[0] && analyze(e.dataTransfer.files[0]));
+
+fetch("/api/samples").then((r) => r.json()).then((urls) => {
+  $("#samples").innerHTML = urls.map((u) => `<img src="${u}?thumb=1" data-src="${u}" alt="Exemple" loading="lazy">`).join("");
+  $("#samples").addEventListener("click", async (e) => {
+    const src = e.target.dataset && e.target.dataset.src;
+    if (src) analyze(await (await fetch(src)).blob());
+  });
+}).catch(() => {});
+</script>
+</body>
+</html>

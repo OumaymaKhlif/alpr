@@ -44,6 +44,16 @@ python scripts/build_plate_dataset.py    # découpes voiture -> plaque, format Y
 - Les poids entraînés (`plate_*.pt`) sont partagés via Google Drive (`MyDrive/ALPR/`)
   et vont dans `models/weights/`.
 
+## Site de test
+
+Affiche chaque étape du pipeline sur une photo (glisser-déposer ou images de test).
+
+```powershell
+python -m uvicorn app.server:app --port 8000
+```
+
+Puis ouvrir http://localhost:8000. Nécessite `models/weights/plate_yolo11s_crops_640.pt`.
+
 ## Structure
 
 | Dossier | Contenu |
