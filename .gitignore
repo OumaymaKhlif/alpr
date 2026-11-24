@@ -28,6 +28,7 @@ kaggle.json
 Thumbs.db
 .vscode/
 .idea/
+.claude/
 
 # Logs
 *.log
