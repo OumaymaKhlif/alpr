@@ -19,7 +19,11 @@ from fastapi.responses import FileResponse, Response
 from src.detection.plate_detector import PlateDetector
 from src.detection.vehicle_detector import LABELS_FR, VehicleDetector
 from src.enhancement.enhance import Enhancer
+from src.plate_preprocessing.rectify import draw_quad, rectify
 from src.utils.viz import ACCENT, draw_box
+
+METHOD_LABEL = {"coins": "perspective corrigée (4 coins)", "rotation": "rotation corrigée",
+                "aucun": "déjà droite, laissée telle quelle"}
 
 ROOT = Path(__file__).resolve().parents[1]
 STATIC = Path(__file__).parent / "static"
@@ -60,17 +64,24 @@ def run_pipeline(image: np.ndarray) -> dict:
     vres = res.vehicles
     vehicles_vis = VehicleDetector.draw(vres)
     plates = []
+    t = time.perf_counter()
     for i, p in enumerate(res.plates):
         car = p.vehicle.crop(res.image).copy()
         vx1, vy1 = p.vehicle.box[:2]
         draw_box(car, (p.box[0] - vx1, p.box[1] - vy1, p.box[2] - vx1, p.box[3] - vy1),
                  f"plaque {p.confidence:.2f}", ACCENT)
-        crop = p.crop(res.image, pad=0.08)
+        crop = p.crop(res.image, pad=0.15)
+        rr = rectify(crop)
         plates.append(dict(
             index=i + 1, confidence=round(p.confidence, 3),
             vehicle=LABELS_FR[p.vehicle.cls], vehicle_confidence=round(p.vehicle.confidence, 3),
             size=f"{p.box[2] - p.box[0]} x {p.box[3] - p.box[1]} px",
-            vehicle_image=b64(car, 700), plate_image=b64(crop, 500, 92)))
+            vehicle_image=b64(car, 700), plate_image=b64(crop, 500, 92),
+            rectification=dict(method=rr.method, label=METHOD_LABEL[rr.method],
+                               corners=b64(draw_quad(crop, rr.quad), 500, 92),
+                               rectified=b64(rr.warped, 700, 92), gray=b64(rr.gray, 700, 92),
+                               binary=b64(rr.binary, 700, 92))))
+    timings["redressement"] = time.perf_counter() - t
 
     d = enh.diagnosis
     return dict(

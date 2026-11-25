@@ -107,6 +107,11 @@
   .plate .crop img { image-rendering: auto; border-radius: 6px; }
   .meta { margin-top: 10px; display: grid; grid-template-columns: auto 1fr; gap: 4px 14px; font-size: 13px; }
   .meta dt { color: var(--ink-3); } .meta dd { margin: 0; font-variant-numeric: tabular-nums; }
+  .rect { display: grid; grid-template-columns: 1fr 1.6fr; gap: 14px; align-items: start; }
+  .rect + .rect { margin-top: 18px; padding-top: 18px; border-top: 1px solid var(--line); }
+  .rect .stack { display: grid; gap: 10px; }
+  .rect .stack img, .rect .src img { max-height: 150px; }
+  .rect .stack figure { margin: 0; }
   .stage.todo .card { box-shadow: none; background: transparent; border-style: dashed; }
   .stage.todo h2, .stage.todo .num { color: var(--ink-3); }
   .empty { color: var(--ink-3); font-size: 14px; margin: 0; }
@@ -127,7 +132,7 @@
     .brand small { display: none; }
     .drop { flex-direction: column; align-items: flex-start; padding: 22px; }
     .samples { grid-template-columns: repeat(3, 1fr); }
-    .pair, .plate { grid-template-columns: 1fr; }
+    .pair, .plate, .rect { grid-template-columns: 1fr; }
     .stage { grid-template-columns: 1fr; }
     .stage .num { margin-bottom: 8px; }
     .stage:not(:last-child)::before { display: none; }
@@ -149,7 +154,7 @@
   <section class="intro">
     <h1>Chaque étape, visible.</h1>
     <p class="lead">Dépose une photo de voiture : le système améliore l'image, détecte les véhicules,
-      puis localise la plaque dans chacun d'eux. Les étapes suivantes s'ajouteront au fil du projet.</p>
+      localise la plaque dans chacun d'eux, puis la redresse et la prépare pour la lecture.</p>
 
     <label class="drop" id="drop">
       <p><strong>Glisse une image ici</strong><br>ou choisis un fichier JPG / PNG</p>
@@ -211,6 +216,19 @@ function render(r) {
       </div>
     </div>`).join("") : `<p class="empty">Aucune plaque trouvée dans les véhicules détectés.</p>`;
 
+  const rects = s.plates.length ? s.plates.map((p) => {
+    const r = p.rectification;
+    return `<div class="rect">
+      <div class="src"><img src="${r.corners}" alt="Coins de la plaque ${p.index}">
+        <p class="cap">Plaque ${p.index} · ${r.method === "coins" ? "4 coins trouvés" : "contour non utilisé"}</p></div>
+      <div class="stack">
+        <figure><img src="${r.rectified}" alt="Redressée"><p class="cap">Redressée · ${esc(r.label)}</p></figure>
+        <figure><img src="${r.gray}" alt="Contraste"><p class="cap">Niveaux de gris + contraste (CLAHE)</p></figure>
+        <figure><img src="${r.binary}" alt="Binarisée"><p class="cap">Binarisée · prête pour la lecture</p></figure>
+      </div>
+    </div>`;
+  }).join("") : `<p class="empty">Pas de plaque à redresser.</p>`;
+
   $("#pipeline").innerHTML = [
     stage(1, "Entrée", "Image reçue", `<img src="${s.input}" alt="Entrée">`),
     stage(2, "Amélioration", "Diagnostic puis traitement adaptatif",
@@ -225,7 +243,8 @@ function render(r) {
       v.items.map((x) => `<span class="chip">${esc(x.type)} ${pct(x.confidence)}</span>`).join("")),
     stage(4, "Plaques", "Détectées dans chaque véhicule (cascade)", plates, "done",
       `<span class="chip accent">${r.timings_ms.detection} ms véhicules + plaques</span>`),
-    stage(5, "Redressement", "4 coins + homographie · à venir", "", "todo"),
+    stage(5, "Redressement", "4 coins + homographie, puis prétraitement", rects, "done",
+      `<span class="chip accent">${r.timings_ms.redressement} ms</span>`),
     stage(6, "Lecture", "OCR + format tunisien · à venir", "", "todo"),
   ].join("");
   $("#summary").scrollIntoView({ behavior: "smooth", block: "start" });
