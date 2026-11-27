@@ -24,6 +24,8 @@ from src.utils.viz import ACCENT, draw_box
 
 from src.enhancement.quality import check_plate_quality  # contrôle de qualité de la plaque
 
+from src.enhancement.sharpen import sharpen_plate  # module de netteté (phase 5)
+
 METHOD_LABEL = {"coins": "perspective corrigée (4 coins)", "rotation": "rotation corrigée",
                 "aucun": "déjà droite, laissée telle quelle"}
 
@@ -84,6 +86,9 @@ def run_pipeline(image: np.ndarray) -> dict:
             crop = enhancer(crop, mode="adaptive").image
         print(f"plaque {i + 1} : {q} -> " + ("OK, lecture directe" if q.ok else "améliorée (" + ", ".join(q.reasons) + ")"))  # trace console
         rr = rectify(crop)                        # redressement
+
+        sh = sharpen_plate(rr.warped)             # netteté appliquée seulement si la plaque redressée est floue
+
         plates.append(dict(
             index=i + 1, confidence=round(p.confidence, 3),
             vehicle=LABELS_FR[p.vehicle.cls], vehicle_confidence=round(p.vehicle.confidence, 3),
@@ -92,7 +97,10 @@ def run_pipeline(image: np.ndarray) -> dict:
             rectification=dict(method=rr.method, label=METHOD_LABEL[rr.method],
                                corners=b64(draw_quad(crop, rr.quad), 500, 92),
                                rectified=b64(rr.warped, 700, 92), gray=b64(rr.gray, 700, 92),
-                               binary=b64(rr.binary, 700, 92))))
+                               binary=b64(rr.binary, 700, 92),
+                               sharp=b64(sh.image, 700, 92),   # plaque après netteté
+                               sharp_info=f"{'appliquée' if sh.applied else 'non nécessaire'} · netteté {sh.before:.0f} → {sh.after:.0f}")))  # texte sous l'image
+
     timings["redressement"] = time.perf_counter() - t
 
     d = enh.diagnosis

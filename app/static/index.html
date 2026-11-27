@@ -225,6 +225,7 @@ function render(r) {
         <figure><img src="${r.rectified}" alt="Redressée"><p class="cap">Redressée · ${esc(r.label)}</p></figure>
         <figure><img src="${r.gray}" alt="Contraste"><p class="cap">Niveaux de gris + contraste (CLAHE)</p></figure>
         <figure><img src="${r.binary}" alt="Binarisée"><p class="cap">Binarisée · prête pour la lecture</p></figure>
+        <figure><img src="${r.sharp}" alt="Netteté"><p class="cap">Netteté · ${esc(r.sharp_info)}</p></figure>
       </div>
     </div>`;
   }).join("") : `<p class="empty">Pas de plaque à redresser.</p>`;
