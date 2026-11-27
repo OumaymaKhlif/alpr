@@ -1,4 +1,2 @@
 methode,rappel_pct,plaques_ratees,iou_moyen,detections_en_trop,fps
-cascade voiture -> plaque,100.0,0,0.86,4,21.36
-directe image entière 640,100.0,0,0.86,8,62.45
-directe image entière 1280,100.0,0,0.857,9,29.31
+cascade voiture -> plaque,99.296,1,0.851,4,21.043

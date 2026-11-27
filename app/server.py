@@ -9,7 +9,7 @@ from __future__ import annotations
 import base64
 import time
 from pathlib import Path
-
+import torch
 import cv2
 import numpy as np
 import pandas as pd
@@ -21,6 +21,8 @@ from src.detection.vehicle_detector import LABELS_FR, VehicleDetector
 from src.enhancement.enhance import Enhancer
 from src.plate_preprocessing.rectify import draw_quad, rectify
 from src.utils.viz import ACCENT, draw_box
+
+from src.enhancement.quality import check_plate_quality  # contrôle de qualité de la plaque
 
 METHOD_LABEL = {"coins": "perspective corrigée (4 coins)", "rotation": "rotation corrigée",
                 "aucun": "déjà droite, laissée telle quelle"}
@@ -51,15 +53,21 @@ def run_pipeline(image: np.ndarray) -> dict:
     s = min(1.0, MAX_SIDE / max(image.shape[:2]))
     if s < 1:
         image = cv2.resize(image, None, fx=s, fy=s, interpolation=cv2.INTER_AREA)
+    
     timings = {}
 
     t = time.perf_counter()
-    enh = enhancer(image, mode="adaptive")
-    timings["amelioration"] = time.perf_counter() - t
+    res = detector.detect(image)                  # détection d'abord, sur l'image brute
+    timings["detection"] = time.perf_counter() - t
 
     t = time.perf_counter()
-    res = detector.detect(enh.image)
-    timings["detection"] = time.perf_counter() - t
+    enh = enhancer(image, mode="none")            # diagnostic seul (rapide), image inchangée
+    if not res.plates:                            # aucune plaque : image probablement difficile
+        enh = enhancer(image, mode="adaptive")    # on améliore l'image entière
+        res = detector.detect(enh.image)          # et on relance la détection
+        print("aucune plaque sur l'image brute -> image améliorée, détection relancée")  # trace console
+    timings["amelioration"] = time.perf_counter() - t
+
 
     vres = res.vehicles
     vehicles_vis = VehicleDetector.draw(vres)
@@ -70,8 +78,12 @@ def run_pipeline(image: np.ndarray) -> dict:
         vx1, vy1 = p.vehicle.box[:2]
         draw_box(car, (p.box[0] - vx1, p.box[1] - vy1, p.box[2] - vx1, p.box[3] - vy1),
                  f"plaque {p.confidence:.2f}", ACCENT)
-        crop = p.crop(res.image, pad=0.15)
-        rr = rectify(crop)
+        crop = p.crop(res.image, pad=0.15)        # plaque découpée
+        q = check_plate_quality(crop)             # contrôle de qualité de la plaque
+        if not q.ok:                              # mauvaise qualité : on améliore le crop seulement
+            crop = enhancer(crop, mode="adaptive").image
+        print(f"plaque {i + 1} : {q} -> " + ("OK, lecture directe" if q.ok else "améliorée (" + ", ".join(q.reasons) + ")"))  # trace console
+        rr = rectify(crop)                        # redressement
         plates.append(dict(
             index=i + 1, confidence=round(p.confidence, 3),
             vehicle=LABELS_FR[p.vehicle.cls], vehicle_confidence=round(p.vehicle.confidence, 3),

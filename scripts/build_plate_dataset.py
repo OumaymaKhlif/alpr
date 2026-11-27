@@ -19,6 +19,7 @@ import shutil
 import sys
 from pathlib import Path
 
+import torch
 import cv2
 import pandas as pd
 from tqdm import tqdm

@@ -18,7 +18,7 @@ from __future__ import annotations
 import sys
 import time
 from pathlib import Path
-
+import torch
 import cv2
 import numpy as np
 import pandas as pd
