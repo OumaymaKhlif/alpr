@@ -30,6 +30,8 @@ def estimate_noise(gray: np.ndarray) -> float:
     """
     m = np.array([[1, -2, 1], [-2, 4, -2], [1, -2, 1]], np.float32)
     resp = cv2.filter2D(gray.astype(np.float32), -1, m)[1:-1, 1:-1]
+    if resp.size == 0:  # image trop petite (moins de 3 px de côté) : pas d'estimation possible
+        return 0.0
     return float(np.sqrt(np.pi / 2) * np.abs(resp).sum() / (6 * resp.size))
 
 

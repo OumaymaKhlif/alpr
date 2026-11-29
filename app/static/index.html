@@ -230,6 +230,13 @@ function render(r) {
     </div>`;
   }).join("") : `<p class="empty">Pas de plaque à redresser.</p>`;
 
+  const reads = s.plates.length ? s.plates.map((p) => {
+    const o = p.reading;
+    return `<div class="rect"><div class="src"><p class="cap">Plaque ${p.index}</p></div>
+      <div class="stack"><p style="font-size:2rem;font-weight:600;margin:0"><span dir="ltr">${esc(o.shown || "—").replace(/[\u0600-\u06FF]+(?:[ .][\u0600-\u06FF]+)*/g, "<bdi>$&</bdi>")}</span></p>
+      <p class="cap">${esc(o.category)} (estimée) · ${o.reliable ? "lecture fiable" : "à vérifier"} · format ${o.valid ? "valide" : "non standard"} · confiance ${pct(o.confidence)} · essai ${o.attempt}</p></div></div>`;
+  }).join("") : `<p class="empty">Pas de plaque à lire.</p>`;
+
   $("#pipeline").innerHTML = [
     stage(1, "Entrée", "Image reçue", `<img src="${s.input}" alt="Entrée">`),
     stage(2, "Amélioration", "Diagnostic puis traitement adaptatif",
@@ -246,7 +253,8 @@ function render(r) {
       `<span class="chip accent">${r.timings_ms.detection} ms véhicules + plaques</span>`),
     stage(5, "Redressement", "4 coins + homographie, puis prétraitement", rects, "done",
       `<span class="chip accent">${r.timings_ms.redressement} ms</span>`),
-    stage(6, "Lecture", "OCR + format tunisien · à venir", "", "todo"),
+    stage(6, "Lecture", "OCR fine-tuné + contrôle du format tunisien", reads, "done",
+      `<span class="chip accent">${r.timings_ms.lecture} ms</span>`),
   ].join("");
   $("#summary").scrollIntoView({ behavior: "smooth", block: "start" });
 }

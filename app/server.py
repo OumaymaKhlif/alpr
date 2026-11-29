@@ -24,7 +24,13 @@ from src.utils.viz import ACCENT, draw_box
 
 from src.enhancement.quality import check_plate_quality  # contrôle de qualité de la plaque
 
-from src.enhancement.sharpen import sharpen_plate  # module de netteté (phase 5)
+from src.enhancement.sharpen import sharpen_plate  # netteté (phase 5)
+
+from src.ocr.best import read_best  # lecture OCR avec secours
+
+from src.pipeline.alpr import CONF_MIN  # seuil de fiabilité de la lecture
+
+from src.ocr.category import read_category  # catégorie de la plaque (mot arabe)
 
 METHOD_LABEL = {"coins": "perspective corrigée (4 coins)", "rotation": "rotation corrigée",
                 "aucun": "déjà droite, laissée telle quelle"}
@@ -41,6 +47,7 @@ detector = PlateDetector(vehicle_detector=VehicleDetector("yolo11s.pt"))
 _warm = np.zeros((480, 640, 3), np.uint8)
 detector.detect(_warm)
 detector.detect_in_crop(_warm)
+read_best(np.zeros((110, 330, 3), np.uint8))  # charge les modèles OCR au démarrage (pas au 1er clic)
 
 
 def b64(img: np.ndarray, max_side: int = 1100, quality: int = 85) -> str:
@@ -75,6 +82,7 @@ def run_pipeline(image: np.ndarray) -> dict:
     vehicles_vis = VehicleDetector.draw(vres)
     plates = []
     t = time.perf_counter()
+    ocr_time = 0.0                                # temps cumulé de l'OCR
     for i, p in enumerate(res.plates):
         car = p.vehicle.crop(res.image).copy()
         vx1, vy1 = p.vehicle.box[:2]
@@ -87,22 +95,39 @@ def run_pipeline(image: np.ndarray) -> dict:
         print(f"plaque {i + 1} : {q} -> " + ("OK, lecture directe" if q.ok else "améliorée (" + ", ".join(q.reasons) + ")"))  # trace console
         rr = rectify(crop)                        # redressement
 
-        sh = sharpen_plate(rr.warped)             # netteté appliquée seulement si la plaque redressée est floue
+        blurry = "flou" in q.reasons                # plaque jugée floue sur le crop brut
+        sharp = sharpen_plate(rr.warped, blurry)    # netteté appliquée seulement si floue
+        t0 = time.perf_counter()                  # chronomètre de l'OCR
+        reading = read_best(rr.warped)            # OCR fine-tuné avec secours + validation du format
+        cat = read_category(rr.warped)            # catégorie estimée : (mot, description, similarité) ou None
+        g = reading.extras["digits"]              # groupes de chiffres lus
+        shown = f"{g[0]} {cat[0]} {g[1]}" if cat and len(g) == 2 else reading.text   # plaque complète
+        ocr_time += time.perf_counter() - t0
 
         plates.append(dict(
             index=i + 1, confidence=round(p.confidence, 3),
             vehicle=LABELS_FR[p.vehicle.cls], vehicle_confidence=round(p.vehicle.confidence, 3),
             size=f"{p.box[2] - p.box[0]} x {p.box[3] - p.box[1]} px",
+            reading=dict(
+                text=reading.text,
+                confidence=round(reading.confidence, 3),
+                valid=bool(reading.is_valid_format),
+                attempt=int(reading.extras.get("attempt", 0)),
+                reliable=bool(reading.is_valid_format) and reading.confidence >= CONF_MIN,
+                shown=shown, category=cat[1] if cat else "catégorie non lue",
+            ),
             vehicle_image=b64(car, 700), plate_image=b64(crop, 500, 92),
             rectification=dict(method=rr.method, label=METHOD_LABEL[rr.method],
                                corners=b64(draw_quad(crop, rr.quad), 500, 92),
                                rectified=b64(rr.warped, 700, 92), gray=b64(rr.gray, 700, 92),
                                binary=b64(rr.binary, 700, 92),
-                               sharp=b64(sh.image, 700, 92),   # plaque après netteté
-                               sharp_info=f"{'appliquée' if sh.applied else 'non nécessaire'} · netteté {sh.before:.0f} → {sh.after:.0f}")))  # texte sous l'image
+                               sharp=b64(sharp, 700, 92),   # plaque après netteté
+                               sharp_info=("appliquée" if blurry else "non nécessaire") + f" · netteté {q.sharpness:.0f}")))
+                                # texte sous l'image
 
-    timings["redressement"] = time.perf_counter() - t
-
+    timings["redressement"] = time.perf_counter() - t - ocr_time   # sans l'OCR
+    timings["lecture"] = ocr_time                                  # OCR seul
+    
     d = enh.diagnosis
     return dict(
         size=f"{image.shape[1]} x {image.shape[0]}",

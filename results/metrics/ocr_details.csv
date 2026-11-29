@@ -1,0 +1,1669 @@
+file,condition,variante,vrai,lu,correct,valide,cer
+0.jpg,net,couleur,123 807,123 0071,False,True,0.3333333333333333
+0.jpg,net,gris,123 807,123 0061,False,True,0.5
+0.jpg,net,binaire,123 807,123 857,False,True,0.16666666666666666
+0.jpg,net,netteté,123 807,123 0071,False,True,0.3333333333333333
+0.jpg,net,fine-tuné,123 807,123,False,False,0.5
+0.jpg,net,fine-tuné + secours,123 807,123 0071,False,True,0.3333333333333333
+0.jpg,flou moyen,couleur,123 807,,False,False,1.0
+0.jpg,flou moyen,gris,123 807,,False,False,1.0
+0.jpg,flou moyen,binaire,123 807,,False,False,1.0
+0.jpg,flou moyen,netteté,123 807,,False,False,1.0
+0.jpg,flou moyen,fine-tuné,123 807,12020,False,False,0.5
+0.jpg,flou moyen,fine-tuné + secours,123 807,12020,False,False,0.5
+1.jpg,net,couleur,123 807,169 3212,False,True,0.8333333333333334
+1.jpg,net,gris,123 807,169 3212,False,True,0.8333333333333334
+1.jpg,net,binaire,123 807,,False,False,1.0
+1.jpg,net,netteté,123 807,169 3212,False,True,0.8333333333333334
+1.jpg,net,fine-tuné,123 807,158 83,False,False,0.6666666666666666
+1.jpg,net,fine-tuné + secours,123 807,169 3212,False,True,0.8333333333333334
+1.jpg,flou moyen,couleur,123 807,212,False,False,0.8333333333333334
+1.jpg,flou moyen,gris,123 807,3,False,False,0.8333333333333334
+1.jpg,flou moyen,binaire,123 807,,False,False,1.0
+1.jpg,flou moyen,netteté,123 807,112,False,False,0.8333333333333334
+1.jpg,flou moyen,fine-tuné,123 807,1608 38,False,False,0.6666666666666666
+1.jpg,flou moyen,fine-tuné + secours,123 807,212,False,False,0.8333333333333334
+101.jpg,net,couleur,130 9017,130 90 7,False,False,0.14285714285714285
+101.jpg,net,gris,130 9017,190 90 7,False,False,0.2857142857142857
+101.jpg,net,binaire,130 9017,130 9017,True,True,0.0
+101.jpg,net,netteté,130 9017,190 90 7,False,False,0.2857142857142857
+101.jpg,net,fine-tuné,130 9017,13090,False,False,0.2857142857142857
+101.jpg,net,fine-tuné + secours,130 9017,130 90 7,False,False,0.14285714285714285
+101.jpg,flou moyen,couleur,130 9017,10 90 1,False,False,0.2857142857142857
+101.jpg,flou moyen,gris,130 9017,90,False,False,0.7142857142857143
+101.jpg,flou moyen,binaire,130 9017,1,False,False,0.8571428571428571
+101.jpg,flou moyen,netteté,130 9017,55 90 1,False,False,0.5714285714285714
+101.jpg,flou moyen,fine-tuné,130 9017,1090,False,False,0.42857142857142855
+101.jpg,flou moyen,fine-tuné + secours,130 9017,1090,False,False,0.42857142857142855
+102.jpg,net,couleur,166 5114,166 5114,True,True,0.0
+102.jpg,net,gris,166 5114,166 5114,True,True,0.0
+102.jpg,net,binaire,166 5114,165 5114,False,True,0.14285714285714285
+102.jpg,net,netteté,166 5114,166 5114,True,True,0.0
+102.jpg,net,fine-tuné,166 5114,166 1393,False,True,0.5714285714285714
+102.jpg,net,fine-tuné + secours,166 5114,166 1393,False,True,0.5714285714285714
+102.jpg,flou moyen,couleur,166 5114,66 35,False,False,0.7142857142857143
+102.jpg,flou moyen,gris,166 5114,66,False,False,0.7142857142857143
+102.jpg,flou moyen,binaire,166 5114,7,False,False,1.0
+102.jpg,flou moyen,netteté,166 5114,66 35,False,False,0.7142857142857143
+102.jpg,flou moyen,fine-tuné,166 5114,166 53943,False,False,0.42857142857142855
+102.jpg,flou moyen,fine-tuné + secours,166 5114,166 93943,False,False,0.5714285714285714
+103.jpg,net,couleur,200 8253,200 8253,True,True,0.0
+103.jpg,net,gris,200 8253,200 8253,True,True,0.0
+103.jpg,net,binaire,200 8253,200 8253,True,True,0.0
+103.jpg,net,netteté,200 8253,200 8253,True,True,0.0
+103.jpg,net,fine-tuné,200 8253,20,False,False,0.7142857142857143
+103.jpg,net,fine-tuné + secours,200 8253,200 8253,True,True,0.0
+103.jpg,flou moyen,couleur,200 8253,200 8253,True,True,0.0
+103.jpg,flou moyen,gris,200 8253,200 8253,True,True,0.0
+103.jpg,flou moyen,binaire,200 8253,200 253,False,True,0.14285714285714285
+103.jpg,flou moyen,netteté,200 8253,200 8253,True,True,0.0
+103.jpg,flou moyen,fine-tuné,200 8253,20 8359,False,True,0.42857142857142855
+103.jpg,flou moyen,fine-tuné + secours,200 8253,20 8359,False,True,0.42857142857142855
+104.jpg,net,couleur,200 8253,200 8253,True,True,0.0
+104.jpg,net,gris,200 8253,200 8253,True,True,0.0
+104.jpg,net,binaire,200 8253,200 8253,True,True,0.0
+104.jpg,net,netteté,200 8253,200 8253,True,True,0.0
+104.jpg,net,fine-tuné,200 8253,20 8589,False,True,0.5714285714285714
+104.jpg,net,fine-tuné + secours,200 8253,20 8589,False,True,0.5714285714285714
+104.jpg,flou moyen,couleur,200 8253,200 8253,True,True,0.0
+104.jpg,flou moyen,gris,200 8253,200 8 5,False,False,0.2857142857142857
+104.jpg,flou moyen,binaire,200 8253,300,False,False,0.7142857142857143
+104.jpg,flou moyen,netteté,200 8253,200 78253,False,False,0.14285714285714285
+104.jpg,flou moyen,fine-tuné,200 8253,20 9889,False,True,0.5714285714285714
+104.jpg,flou moyen,fine-tuné + secours,200 8253,20 9889,False,True,0.5714285714285714
+105.jpg,net,couleur,140 9232,0339232,False,False,0.42857142857142855
+105.jpg,net,gris,140 9232,03 9232,False,True,0.42857142857142855
+105.jpg,net,binaire,140 9232,32,False,False,0.7142857142857143
+105.jpg,net,netteté,140 9232,0 39232,False,False,0.42857142857142855
+105.jpg,net,fine-tuné,140 9232,101 28239,False,False,0.7142857142857143
+105.jpg,net,fine-tuné + secours,140 9232,101 139,False,True,0.5714285714285714
+105.jpg,flou moyen,couleur,140 9232,0,False,False,0.8571428571428571
+105.jpg,flou moyen,gris,140 9232,,False,False,1.0
+105.jpg,flou moyen,binaire,140 9232,,False,False,1.0
+105.jpg,flou moyen,netteté,140 9232,30,False,False,0.8571428571428571
+105.jpg,flou moyen,fine-tuné,140 9232,12 829,False,True,0.7142857142857143
+105.jpg,flou moyen,fine-tuné + secours,140 9232,12 829,False,True,0.7142857142857143
+106.jpg,net,couleur,140 9232,140 9232,True,True,0.0
+106.jpg,net,gris,140 9232,140 9232,True,True,0.0
+106.jpg,net,binaire,140 9232,140 9232,True,True,0.0
+106.jpg,net,netteté,140 9232,140 9232,True,True,0.0
+106.jpg,net,fine-tuné,140 9232,1,False,False,0.8571428571428571
+106.jpg,net,fine-tuné + secours,140 9232,140 9232,True,True,0.0
+106.jpg,flou moyen,couleur,140 9232,10 89232,False,False,0.2857142857142857
+106.jpg,flou moyen,gris,140 9232,10 932,False,True,0.2857142857142857
+106.jpg,flou moyen,binaire,140 9232,1,False,False,0.8571428571428571
+106.jpg,flou moyen,netteté,140 9232,1089232,False,False,0.2857142857142857
+106.jpg,flou moyen,fine-tuné,140 9232,10 3822,False,True,0.5714285714285714
+106.jpg,flou moyen,fine-tuné + secours,140 9232,10 3822,False,True,0.5714285714285714
+107.jpg,net,couleur,140 9232,0 9,False,False,0.7142857142857143
+107.jpg,net,gris,140 9232,,False,False,1.0
+107.jpg,net,binaire,140 9232,1 8,False,False,0.8571428571428571
+107.jpg,net,netteté,140 9232,809,False,False,0.7142857142857143
+107.jpg,net,fine-tuné,140 9232,10 93981,False,False,0.7142857142857143
+107.jpg,net,fine-tuné + secours,140 9232,10 991,False,True,0.5714285714285714
+107.jpg,flou moyen,couleur,140 9232,,False,False,1.0
+107.jpg,flou moyen,gris,140 9232,,False,False,1.0
+107.jpg,flou moyen,binaire,140 9232,,False,False,1.0
+107.jpg,flou moyen,netteté,140 9232,,False,False,1.0
+107.jpg,flou moyen,fine-tuné,140 9232,141 3459,False,True,0.7142857142857143
+107.jpg,flou moyen,fine-tuné + secours,140 9232,141 3459,False,True,0.7142857142857143
+108.jpg,net,couleur,140 9232,740 9232,False,True,0.14285714285714285
+108.jpg,net,gris,140 9232,740 9232,False,True,0.14285714285714285
+108.jpg,net,binaire,140 9232,140 39232,False,False,0.14285714285714285
+108.jpg,net,netteté,140 9232,740 9232,False,True,0.14285714285714285
+108.jpg,net,fine-tuné,140 9232,101 173,False,True,0.7142857142857143
+108.jpg,net,fine-tuné + secours,140 9232,101 173,False,True,0.7142857142857143
+108.jpg,flou moyen,couleur,140 9232,1039,False,False,0.5714285714285714
+108.jpg,flou moyen,gris,140 9232,10 9,False,False,0.5714285714285714
+108.jpg,flou moyen,binaire,140 9232,,False,False,1.0
+108.jpg,flou moyen,netteté,140 9232,1039,False,False,0.5714285714285714
+108.jpg,flou moyen,fine-tuné,140 9232,10 3822,False,True,0.5714285714285714
+108.jpg,flou moyen,fine-tuné + secours,140 9232,10 3822,False,True,0.5714285714285714
+109.jpg,net,couleur,188 6748,1 5,False,False,0.8571428571428571
+109.jpg,net,gris,188 6748,,False,False,1.0
+109.jpg,net,binaire,188 6748,,False,False,1.0
+109.jpg,net,netteté,188 6748,,False,False,1.0
+109.jpg,net,fine-tuné,188 6748,20 302,False,True,1.0
+109.jpg,net,fine-tuné + secours,188 6748,20 302,False,True,1.0
+109.jpg,flou moyen,couleur,188 6748,,False,False,1.0
+109.jpg,flou moyen,gris,188 6748,,False,False,1.0
+109.jpg,flou moyen,binaire,188 6748,,False,False,1.0
+109.jpg,flou moyen,netteté,188 6748,,False,False,1.0
+109.jpg,flou moyen,fine-tuné,188 6748,8201 349,False,False,0.8571428571428571
+109.jpg,flou moyen,fine-tuné + secours,188 6748,20 39,False,False,1.0
+11.jpg,net,couleur,130 5741,1 7 575,False,False,0.5714285714285714
+11.jpg,net,gris,130 5741,57 57,False,False,0.7142857142857143
+11.jpg,net,binaire,130 5741,578,False,False,0.7142857142857143
+11.jpg,net,netteté,130 5741,575,False,False,0.7142857142857143
+11.jpg,net,fine-tuné,130 5741,130 593,False,True,0.42857142857142855
+11.jpg,net,fine-tuné + secours,130 5741,130 593,False,True,0.42857142857142855
+11.jpg,flou moyen,couleur,130 5741,15 52,False,False,0.7142857142857143
+11.jpg,flou moyen,gris,130 5741,55 5,False,False,0.8571428571428571
+11.jpg,flou moyen,binaire,130 5741,5,False,False,0.8571428571428571
+11.jpg,flou moyen,netteté,130 5741,15 5 0,False,False,0.7142857142857143
+11.jpg,flou moyen,fine-tuné,130 5741,130 5393,False,True,0.42857142857142855
+11.jpg,flou moyen,fine-tuné + secours,130 5741,130 5393,False,True,0.42857142857142855
+110.jpg,net,couleur,188 6748,100 6740,False,True,0.42857142857142855
+110.jpg,net,gris,188 6748,100 6740,False,True,0.42857142857142855
+110.jpg,net,binaire,188 6748,100 0748,False,True,0.42857142857142855
+110.jpg,net,netteté,188 6748,100 6740,False,True,0.42857142857142855
+110.jpg,net,fine-tuné,188 6748,188 8,False,False,0.42857142857142855
+110.jpg,net,fine-tuné + secours,188 6748,100 6740,False,True,0.42857142857142855
+110.jpg,flou moyen,couleur,188 6748,188 861 8,False,False,0.42857142857142855
+110.jpg,flou moyen,gris,188 6748,100 61 0,False,False,0.7142857142857143
+110.jpg,flou moyen,binaire,188 6748,,False,False,1.0
+110.jpg,flou moyen,netteté,188 6748,188 767 8,False,False,0.2857142857142857
+110.jpg,flou moyen,fine-tuné,188 6748,1888,False,False,0.42857142857142855
+110.jpg,flou moyen,fine-tuné + secours,188 6748,1888,False,False,0.42857142857142855
+111.jpg,net,couleur,188 6748,09,False,False,1.0
+111.jpg,net,gris,188 6748,,False,False,1.0
+111.jpg,net,binaire,188 6748,,False,False,1.0
+111.jpg,net,netteté,188 6748,78,False,False,0.7142857142857143
+111.jpg,net,fine-tuné,188 6748,198 8084,False,True,0.5714285714285714
+111.jpg,net,fine-tuné + secours,188 6748,198 8084,False,True,0.5714285714285714
+111.jpg,flou moyen,couleur,188 6748,,False,False,1.0
+111.jpg,flou moyen,gris,188 6748,,False,False,1.0
+111.jpg,flou moyen,binaire,188 6748,,False,False,1.0
+111.jpg,flou moyen,netteté,188 6748,,False,False,1.0
+111.jpg,flou moyen,fine-tuné,188 6748,184 9459,False,True,0.7142857142857143
+111.jpg,flou moyen,fine-tuné + secours,188 6748,184 9459,False,True,0.7142857142857143
+112.jpg,net,couleur,188 6748,100 6740,False,True,0.42857142857142855
+112.jpg,net,gris,188 6748,100 67 0,False,False,0.5714285714285714
+112.jpg,net,binaire,188 6748,80 6,False,False,0.7142857142857143
+112.jpg,net,netteté,188 6748,180 6748,False,True,0.14285714285714285
+112.jpg,net,fine-tuné,188 6748,188 88,False,False,0.42857142857142855
+112.jpg,net,fine-tuné + secours,188 6748,100 6740,False,True,0.42857142857142855
+112.jpg,flou moyen,couleur,188 6748,188 8,False,False,0.42857142857142855
+112.jpg,flou moyen,gris,188 6748,19,False,False,0.8571428571428571
+112.jpg,flou moyen,binaire,188 6748,,False,False,1.0
+112.jpg,flou moyen,netteté,188 6748,188 67 8,False,False,0.14285714285714285
+112.jpg,flou moyen,fine-tuné,188 6748,1888,False,False,0.42857142857142855
+112.jpg,flou moyen,fine-tuné + secours,188 6748,1888,False,False,0.42857142857142855
+113.jpg,net,couleur,202 2806,02 2800,False,True,0.2857142857142857
+113.jpg,net,gris,202 2806,22 2800,False,True,0.2857142857142857
+113.jpg,net,binaire,202 2806,70,False,False,0.8571428571428571
+113.jpg,net,netteté,202 2806,52 2800,False,True,0.42857142857142855
+113.jpg,net,fine-tuné,202 2806,20 3083,False,True,0.5714285714285714
+113.jpg,net,fine-tuné + secours,202 2806,20 3083,False,True,0.5714285714285714
+113.jpg,flou moyen,couleur,202 2806,,False,False,1.0
+113.jpg,flou moyen,gris,202 2806,,False,False,1.0
+113.jpg,flou moyen,binaire,202 2806,,False,False,1.0
+113.jpg,flou moyen,netteté,202 2806,,False,False,1.0
+113.jpg,flou moyen,fine-tuné,202 2806,201059,False,False,0.7142857142857143
+113.jpg,flou moyen,fine-tuné + secours,202 2806,201059,False,False,0.7142857142857143
+114.jpg,net,couleur,192 9065,193 9 65,False,False,0.2857142857142857
+114.jpg,net,gris,192 9065,193 9 65,False,False,0.2857142857142857
+114.jpg,net,binaire,192 9065,193 9065,False,True,0.14285714285714285
+114.jpg,net,netteté,192 9065,193 9 65,False,False,0.2857142857142857
+114.jpg,net,fine-tuné,192 9065,1936,False,False,0.5714285714285714
+114.jpg,net,fine-tuné + secours,192 9065,193 9 65,False,False,0.2857142857142857
+114.jpg,flou moyen,couleur,192 9065,9 05,False,False,0.5714285714285714
+114.jpg,flou moyen,gris,192 9065,19 905,False,True,0.2857142857142857
+114.jpg,flou moyen,binaire,192 9065,10 05,False,False,0.5714285714285714
+114.jpg,flou moyen,netteté,192 9065,93 9005,False,True,0.42857142857142855
+114.jpg,flou moyen,fine-tuné,192 9065,13 853,False,True,0.8571428571428571
+114.jpg,flou moyen,fine-tuné + secours,192 9065,13 853,False,True,0.8571428571428571
+115.jpg,net,couleur,193 9065,193 9 65,False,False,0.14285714285714285
+115.jpg,net,gris,193 9065,193 9065,True,True,0.0
+115.jpg,net,binaire,193 9065,193 9065,True,True,0.0
+115.jpg,net,netteté,193 9065,193 9 65,False,False,0.14285714285714285
+115.jpg,net,fine-tuné,193 9065,193,False,False,0.5714285714285714
+115.jpg,net,fine-tuné + secours,193 9065,193,False,False,0.5714285714285714
+115.jpg,flou moyen,couleur,193 9065,,False,False,1.0
+115.jpg,flou moyen,gris,193 9065,,False,False,1.0
+115.jpg,flou moyen,binaire,193 9065,,False,False,1.0
+115.jpg,flou moyen,netteté,193 9065,,False,False,1.0
+115.jpg,flou moyen,fine-tuné,193 9065,23,False,False,0.8571428571428571
+115.jpg,flou moyen,fine-tuné + secours,193 9065,23,False,False,0.8571428571428571
+116.jpg,net,couleur,193 9065,193 9,False,False,0.42857142857142855
+116.jpg,net,gris,193 9065,193,False,False,0.5714285714285714
+116.jpg,net,binaire,193 9065,,False,False,1.0
+116.jpg,net,netteté,193 9065,19095,False,False,0.42857142857142855
+116.jpg,net,fine-tuné,193 9065,1304 3036,False,False,0.8571428571428571
+116.jpg,net,fine-tuné + secours,193 9065,13041 3061,False,False,0.8571428571428571
+116.jpg,flou moyen,couleur,193 9065,,False,False,1.0
+116.jpg,flou moyen,gris,193 9065,,False,False,1.0
+116.jpg,flou moyen,binaire,193 9065,,False,False,1.0
+116.jpg,flou moyen,netteté,193 9065,,False,False,1.0
+116.jpg,flou moyen,fine-tuné,193 9065,181 3259,False,True,0.8571428571428571
+116.jpg,flou moyen,fine-tuné + secours,193 9065,181 3259,False,True,0.8571428571428571
+117.jpg,net,couleur,193 9065,9 65 193,False,False,0.8571428571428571
+117.jpg,net,gris,193 9065,9 65 193,False,False,0.8571428571428571
+117.jpg,net,binaire,193 9065,9065 193,False,False,0.8571428571428571
+117.jpg,net,netteté,193 9065,9 65 193,False,False,0.8571428571428571
+117.jpg,net,fine-tuné,193 9065,1393 965,False,False,0.2857142857142857
+117.jpg,net,fine-tuné + secours,193 9065,9 65 193,False,False,0.8571428571428571
+117.jpg,flou moyen,couleur,193 9065,193319065,False,False,0.2857142857142857
+117.jpg,flou moyen,gris,193 9065,1933 905,False,False,0.2857142857142857
+117.jpg,flou moyen,binaire,193 9065,,False,False,1.0
+117.jpg,flou moyen,netteté,193 9065,1933 9065,False,False,0.14285714285714285
+117.jpg,flou moyen,fine-tuné,193 9065,153,False,False,0.7142857142857143
+117.jpg,flou moyen,fine-tuné + secours,193 9065,13,False,False,0.7142857142857143
+118.jpg,net,couleur,185 6102,185 6102,True,True,0.0
+118.jpg,net,gris,185 6102,185 552,False,True,0.42857142857142855
+118.jpg,net,binaire,185 6102,,False,False,1.0
+118.jpg,net,netteté,185 6102,185 010,False,True,0.2857142857142857
+118.jpg,net,fine-tuné,185 6102,183 893,False,True,0.7142857142857143
+118.jpg,net,fine-tuné + secours,185 6102,183 893,False,True,0.7142857142857143
+118.jpg,flou moyen,couleur,185 6102,,False,False,1.0
+118.jpg,flou moyen,gris,185 6102,,False,False,1.0
+118.jpg,flou moyen,binaire,185 6102,,False,False,1.0
+118.jpg,flou moyen,netteté,185 6102,,False,False,1.0
+118.jpg,flou moyen,fine-tuné,185 6102,105 3403,False,True,0.5714285714285714
+118.jpg,flou moyen,fine-tuné + secours,185 6102,105 3403,False,True,0.5714285714285714
+119.jpg,net,couleur,185 6102,6102 185,False,False,0.8571428571428571
+119.jpg,net,gris,185 6102,6102 185,False,False,0.8571428571428571
+119.jpg,net,binaire,185 6102,6102 185,False,False,0.8571428571428571
+119.jpg,net,netteté,185 6102,6102 185,False,False,0.8571428571428571
+119.jpg,net,fine-tuné,185 6102,185 3932,False,True,0.42857142857142855
+119.jpg,net,fine-tuné + secours,185 6102,185 3932,False,True,0.42857142857142855
+119.jpg,flou moyen,couleur,185 6102,185 6102,True,True,0.0
+119.jpg,flou moyen,gris,185 6102,185 602,False,True,0.14285714285714285
+119.jpg,flou moyen,binaire,185 6102,6 1,False,False,0.7142857142857143
+119.jpg,flou moyen,netteté,185 6102,185 6102,True,True,0.0
+119.jpg,flou moyen,fine-tuné,185 6102,185 9920,False,True,0.5714285714285714
+119.jpg,flou moyen,fine-tuné + secours,185 6102,185 9920,False,True,0.5714285714285714
+12.jpg,net,couleur,10 10,15 15,False,False,0.5
+12.jpg,net,gris,10 10,15 15,False,False,0.5
+12.jpg,net,binaire,10 10,15 15,False,False,0.5
+12.jpg,net,netteté,10 10,15 15,False,False,0.5
+12.jpg,net,fine-tuné,10 10,100,False,False,0.25
+12.jpg,net,fine-tuné + secours,10 10,15 15,False,False,0.5
+12.jpg,flou moyen,couleur,10 10,15 15,False,False,0.5
+12.jpg,flou moyen,gris,10 10,1 15,False,False,0.5
+12.jpg,flou moyen,binaire,10 10,,False,False,1.0
+12.jpg,flou moyen,netteté,10 10,15 10,False,False,0.25
+12.jpg,flou moyen,fine-tuné,10 10,10 93091,False,False,1.0
+12.jpg,flou moyen,fine-tuné + secours,10 10,10 93091,False,False,1.0
+120.jpg,net,couleur,185 6102,185 602,False,True,0.14285714285714285
+120.jpg,net,gris,185 6102,5 63,False,False,0.7142857142857143
+120.jpg,net,binaire,185 6102,3,False,False,1.0
+120.jpg,net,netteté,185 6102,05 62,False,False,0.5714285714285714
+120.jpg,net,fine-tuné,185 6102,19 9059,False,True,0.8571428571428571
+120.jpg,net,fine-tuné + secours,185 6102,19 9059,False,True,0.8571428571428571
+120.jpg,flou moyen,couleur,185 6102,,False,False,1.0
+120.jpg,flou moyen,gris,185 6102,,False,False,1.0
+120.jpg,flou moyen,binaire,185 6102,,False,False,1.0
+120.jpg,flou moyen,netteté,185 6102,,False,False,1.0
+120.jpg,flou moyen,fine-tuné,185 6102,1849 9656,False,False,0.8571428571428571
+120.jpg,flou moyen,fine-tuné + secours,185 6102,1849 9656,False,False,0.8571428571428571
+121.jpg,net,couleur,185 6102,185 6102,True,True,0.0
+121.jpg,net,gris,185 6102,185 6102,True,True,0.0
+121.jpg,net,binaire,185 6102,185 6102,True,True,0.0
+121.jpg,net,netteté,185 6102,185 6102,True,True,0.0
+121.jpg,net,fine-tuné,185 6102,185 502,False,True,0.2857142857142857
+121.jpg,net,fine-tuné + secours,185 6102,185 502,False,True,0.2857142857142857
+121.jpg,flou moyen,couleur,185 6102,185316102,False,False,0.2857142857142857
+121.jpg,flou moyen,gris,185 6102,1853602,False,False,0.2857142857142857
+121.jpg,flou moyen,binaire,185 6102,,False,False,1.0
+121.jpg,flou moyen,netteté,185 6102,1853 6102,False,False,0.14285714285714285
+121.jpg,flou moyen,fine-tuné,185 6102,185 990,False,True,0.42857142857142855
+121.jpg,flou moyen,fine-tuné + secours,185 6102,185 990,False,True,0.42857142857142855
+122.jpg,net,couleur,180 3049,00 3049,False,True,0.2857142857142857
+122.jpg,net,gris,180 3049,0373049,False,False,0.42857142857142855
+122.jpg,net,binaire,180 3049,8 309,False,False,0.42857142857142855
+122.jpg,net,netteté,180 3049,00 73049,False,False,0.42857142857142855
+122.jpg,net,fine-tuné,180 3049,1309 349,False,False,0.42857142857142855
+122.jpg,net,fine-tuné + secours,180 3049,00 3049,False,True,0.2857142857142857
+122.jpg,flou moyen,couleur,180 3049,,False,False,1.0
+122.jpg,flou moyen,gris,180 3049,,False,False,1.0
+122.jpg,flou moyen,binaire,180 3049,,False,False,1.0
+122.jpg,flou moyen,netteté,180 3049,,False,False,1.0
+122.jpg,flou moyen,fine-tuné,180 3049,14 1524,False,True,0.7142857142857143
+122.jpg,flou moyen,fine-tuné + secours,180 3049,14 1524,False,True,0.7142857142857143
+123.jpg,net,couleur,180 3049,180 3049,True,True,0.0
+123.jpg,net,gris,180 3049,180 3049,True,True,0.0
+123.jpg,net,binaire,180 3049,180 3049,True,True,0.0
+123.jpg,net,netteté,180 3049,180 3049,True,True,0.0
+123.jpg,net,fine-tuné,180 3049,180 4340,False,True,0.42857142857142855
+123.jpg,net,fine-tuné + secours,180 3049,180 4340,False,True,0.42857142857142855
+123.jpg,flou moyen,couleur,180 3049,180 3049,True,True,0.0
+123.jpg,flou moyen,gris,180 3049,180 30 9,False,False,0.14285714285714285
+123.jpg,flou moyen,binaire,180 3049,35,False,False,0.8571428571428571
+123.jpg,flou moyen,netteté,180 3049,180 3049,True,True,0.0
+123.jpg,flou moyen,fine-tuné,180 3049,180 93409,False,False,0.42857142857142855
+123.jpg,flou moyen,fine-tuné + secours,180 3049,180 3049,True,True,0.0
+124.jpg,net,couleur,202 2806,202 2800,False,True,0.14285714285714285
+124.jpg,net,gris,202 2806,2 2 2800,False,False,0.2857142857142857
+124.jpg,net,binaire,202 2806,2 2 28 5,False,False,0.42857142857142855
+124.jpg,net,netteté,202 2806,2 2 2850,False,False,0.42857142857142855
+124.jpg,net,fine-tuné,202 2806,2028,False,False,0.42857142857142855
+124.jpg,net,fine-tuné + secours,202 2806,202 2800,False,True,0.14285714285714285
+124.jpg,flou moyen,couleur,202 2806,2 2806,False,False,0.2857142857142857
+124.jpg,flou moyen,gris,202 2806,2 80,False,False,0.5714285714285714
+124.jpg,flou moyen,binaire,202 2806,,False,False,1.0
+124.jpg,flou moyen,netteté,202 2806,2 2 28 0,False,False,0.2857142857142857
+124.jpg,flou moyen,fine-tuné,202 2806,202 30636,False,False,0.5714285714285714
+124.jpg,flou moyen,fine-tuné + secours,202 2806,202 30636,False,False,0.5714285714285714
+125.jpg,net,couleur,180 3049,730 9 180,False,False,0.8571428571428571
+125.jpg,net,gris,180 3049,500 79,False,False,0.5714285714285714
+125.jpg,net,binaire,180 3049,,False,False,1.0
+125.jpg,net,netteté,180 3049,7309 80,False,False,0.8571428571428571
+125.jpg,net,fine-tuné,180 3049,183 83959,False,False,0.5714285714285714
+125.jpg,net,fine-tuné + secours,180 3049,188 3956,False,True,0.5714285714285714
+125.jpg,flou moyen,couleur,180 3049,,False,False,1.0
+125.jpg,flou moyen,gris,180 3049,,False,False,1.0
+125.jpg,flou moyen,binaire,180 3049,,False,False,1.0
+125.jpg,flou moyen,netteté,180 3049,,False,False,1.0
+125.jpg,flou moyen,fine-tuné,180 3049,194 346,False,True,0.5714285714285714
+125.jpg,flou moyen,fine-tuné + secours,180 3049,194 346,False,True,0.5714285714285714
+126.jpg,net,couleur,180 3049,180 3049,True,True,0.0
+126.jpg,net,gris,180 3049,180 3049,True,True,0.0
+126.jpg,net,binaire,180 3049,180 3049,True,True,0.0
+126.jpg,net,netteté,180 3049,180 3049,True,True,0.0
+126.jpg,net,fine-tuné,180 3049,180840,False,False,0.42857142857142855
+126.jpg,net,fine-tuné + secours,180 3049,180 3049,True,True,0.0
+126.jpg,flou moyen,couleur,180 3049,1803230 9,False,False,0.42857142857142855
+126.jpg,flou moyen,gris,180 3049,180330 9,False,False,0.2857142857142857
+126.jpg,flou moyen,binaire,180 3049,,False,False,1.0
+126.jpg,flou moyen,netteté,180 3049,180330 9,False,False,0.2857142857142857
+126.jpg,flou moyen,fine-tuné,180 3049,180 9849,False,True,0.2857142857142857
+126.jpg,flou moyen,fine-tuné + secours,180 3049,180 9849,False,True,0.2857142857142857
+127.jpg,net,couleur,191 4422,191 22,False,False,0.2857142857142857
+127.jpg,net,gris,191 4422,191 22,False,False,0.2857142857142857
+127.jpg,net,binaire,191 4422,191,False,False,0.5714285714285714
+127.jpg,net,netteté,191 4422,191 4422,True,True,0.0
+127.jpg,net,fine-tuné,191 4422,174 479,False,True,0.5714285714285714
+127.jpg,net,fine-tuné + secours,191 4422,174 479,False,True,0.5714285714285714
+127.jpg,flou moyen,couleur,191 4422,,False,False,1.0
+127.jpg,flou moyen,gris,191 4422,,False,False,1.0
+127.jpg,flou moyen,binaire,191 4422,,False,False,1.0
+127.jpg,flou moyen,netteté,191 4422,,False,False,1.0
+127.jpg,flou moyen,fine-tuné,191 4422,20 944,False,True,0.7142857142857143
+127.jpg,flou moyen,fine-tuné + secours,191 4422,20 944,False,True,0.7142857142857143
+128.jpg,net,couleur,191 4422,191 422,False,True,0.14285714285714285
+128.jpg,net,gris,191 4422,191 422,False,True,0.14285714285714285
+128.jpg,net,binaire,191 4422,191 422,False,True,0.14285714285714285
+128.jpg,net,netteté,191 4422,191 422,False,True,0.14285714285714285
+128.jpg,net,fine-tuné,191 4422,191 124,False,True,0.42857142857142855
+128.jpg,net,fine-tuné + secours,191 4422,191 124,False,True,0.42857142857142855
+128.jpg,flou moyen,couleur,191 4422,191 3422,False,True,0.14285714285714285
+128.jpg,flou moyen,gris,191 4422,191 22,False,False,0.2857142857142857
+128.jpg,flou moyen,binaire,191 4422,1 1,False,False,0.7142857142857143
+128.jpg,flou moyen,netteté,191 4422,191 3 4 22,False,False,0.14285714285714285
+128.jpg,flou moyen,fine-tuné,191 4422,191 134,False,True,0.5714285714285714
+128.jpg,flou moyen,fine-tuné + secours,191 4422,191 134,False,True,0.5714285714285714
+129.jpg,net,couleur,191 4422,191 422,False,True,0.14285714285714285
+129.jpg,net,gris,191 4422,191 4422,True,True,0.0
+129.jpg,net,binaire,191 4422,91,False,False,0.7142857142857143
+129.jpg,net,netteté,191 4422,191 4422,True,True,0.0
+129.jpg,net,fine-tuné,191 4422,139 999,False,True,0.8571428571428571
+129.jpg,net,fine-tuné + secours,191 4422,139 999,False,True,0.8571428571428571
+129.jpg,flou moyen,couleur,191 4422,,False,False,1.0
+129.jpg,flou moyen,gris,191 4422,,False,False,1.0
+129.jpg,flou moyen,binaire,191 4422,,False,False,1.0
+129.jpg,flou moyen,netteté,191 4422,,False,False,1.0
+129.jpg,flou moyen,fine-tuné,191 4422,13,False,False,0.8571428571428571
+129.jpg,flou moyen,fine-tuné + secours,191 4422,13,False,False,0.8571428571428571
+13.jpg,net,couleur,106 5690,106 5690,True,True,0.0
+13.jpg,net,gris,106 5690,106 5690,True,True,0.0
+13.jpg,net,binaire,106 5690,106 569,False,True,0.14285714285714285
+13.jpg,net,netteté,106 5690,106 5690,True,True,0.0
+13.jpg,net,fine-tuné,106 5690,10883,False,False,0.7142857142857143
+13.jpg,net,fine-tuné + secours,106 5690,10 883,False,True,0.7142857142857143
+13.jpg,flou moyen,couleur,106 5690,85,False,False,0.8571428571428571
+13.jpg,flou moyen,gris,106 5690,1,False,False,0.8571428571428571
+13.jpg,flou moyen,binaire,106 5690,,False,False,1.0
+13.jpg,flou moyen,netteté,106 5690,10,False,False,0.7142857142857143
+13.jpg,flou moyen,fine-tuné,106 5690,1,False,False,0.8571428571428571
+13.jpg,flou moyen,fine-tuné + secours,106 5690,1,False,False,0.8571428571428571
+130.jpg,net,couleur,191 4422,191 4422,True,True,0.0
+130.jpg,net,gris,191 4422,191 422,False,True,0.14285714285714285
+130.jpg,net,binaire,191 4422,,False,False,1.0
+130.jpg,net,netteté,191 4422,191 4422,True,True,0.0
+130.jpg,net,fine-tuné,191 4422,191 122,False,True,0.2857142857142857
+130.jpg,net,fine-tuné + secours,191 4422,191 122,False,True,0.2857142857142857
+130.jpg,flou moyen,couleur,191 4422,191 72,False,False,0.42857142857142855
+130.jpg,flou moyen,gris,191 4422,191 22,False,False,0.2857142857142857
+130.jpg,flou moyen,binaire,191 4422,,False,False,1.0
+130.jpg,flou moyen,netteté,191 4422,191 1422,False,True,0.14285714285714285
+130.jpg,flou moyen,fine-tuné,191 4422,191 122,False,True,0.2857142857142857
+130.jpg,flou moyen,fine-tuné + secours,191 4422,191 122,False,True,0.2857142857142857
+131.jpg,net,couleur,152 8355,1 52 8355,False,False,0.0
+131.jpg,net,gris,152 8355,1 52 0355,False,False,0.14285714285714285
+131.jpg,net,binaire,152 8355,1 52 8355,False,False,0.0
+131.jpg,net,netteté,152 8355,1 5 2 0355,False,False,0.14285714285714285
+131.jpg,net,fine-tuné,152 8355,152 98658,False,False,0.42857142857142855
+131.jpg,net,fine-tuné + secours,152 8355,1 52 8355,False,False,0.0
+131.jpg,flou moyen,couleur,152 8355,153 8 5,False,False,0.42857142857142855
+131.jpg,flou moyen,gris,152 8355,85,False,False,0.7142857142857143
+131.jpg,flou moyen,binaire,152 8355,,False,False,1.0
+131.jpg,flou moyen,netteté,152 8355,1523 8 55,False,False,0.2857142857142857
+131.jpg,flou moyen,fine-tuné,152 8355,152 9858,False,True,0.42857142857142855
+131.jpg,flou moyen,fine-tuné + secours,152 8355,152 9858,False,True,0.42857142857142855
+132.jpg,net,couleur,152 8355,,False,False,1.0
+132.jpg,net,gris,152 8355,,False,False,1.0
+132.jpg,net,binaire,152 8355,,False,False,1.0
+132.jpg,net,netteté,152 8355,,False,False,1.0
+132.jpg,net,fine-tuné,152 8355,137 9681,False,True,0.8571428571428571
+132.jpg,net,fine-tuné + secours,152 8355,137 9681,False,True,0.8571428571428571
+132.jpg,flou moyen,couleur,152 8355,7,False,False,1.0
+132.jpg,flou moyen,gris,152 8355,15,False,False,0.7142857142857143
+132.jpg,flou moyen,binaire,152 8355,,False,False,1.0
+132.jpg,flou moyen,netteté,152 8355,7,False,False,1.0
+132.jpg,flou moyen,fine-tuné,152 8355,141 7899,False,True,0.8571428571428571
+132.jpg,flou moyen,fine-tuné + secours,152 8355,141 7899,False,True,0.8571428571428571
+133.jpg,net,couleur,152 8355,1 52 0355,False,False,0.14285714285714285
+133.jpg,net,gris,152 8355,152 0355,False,True,0.14285714285714285
+133.jpg,net,binaire,152 8355,1 52 0355,False,False,0.14285714285714285
+133.jpg,net,netteté,152 8355,152 0355,False,True,0.14285714285714285
+133.jpg,net,fine-tuné,152 8355,152 853,False,True,0.2857142857142857
+133.jpg,net,fine-tuné + secours,152 8355,152 853,False,True,0.2857142857142857
+133.jpg,flou moyen,couleur,152 8355,153 8555,False,True,0.2857142857142857
+133.jpg,flou moyen,gris,152 8355,5 8555,False,False,0.42857142857142855
+133.jpg,flou moyen,binaire,152 8355,,False,False,1.0
+133.jpg,flou moyen,netteté,152 8355,152 8555,False,True,0.14285714285714285
+133.jpg,flou moyen,fine-tuné,152 8355,153,False,False,0.5714285714285714
+133.jpg,flou moyen,fine-tuné + secours,152 8355,153 8555,False,True,0.2857142857142857
+134.jpg,net,couleur,169 7882,169 7882 83 2,False,False,0.42857142857142855
+134.jpg,net,gris,169 7882,169 7882 78 0,False,False,0.42857142857142855
+134.jpg,net,binaire,169 7882,169 7882 70697,False,False,0.7142857142857143
+134.jpg,net,netteté,169 7882,169 7882 8 5,False,False,0.2857142857142857
+134.jpg,net,fine-tuné,169 7882,19 882,False,True,0.2857142857142857
+134.jpg,net,fine-tuné + secours,169 7882,19 882,False,True,0.2857142857142857
+134.jpg,flou moyen,couleur,169 7882,169 7882,True,True,0.0
+134.jpg,flou moyen,gris,169 7882,169 7882,True,True,0.0
+134.jpg,flou moyen,binaire,169 7882,189 7,False,False,0.5714285714285714
+134.jpg,flou moyen,netteté,169 7882,169 7882,True,True,0.0
+134.jpg,flou moyen,fine-tuné,169 7882,19 9882,False,True,0.2857142857142857
+134.jpg,flou moyen,fine-tuné + secours,169 7882,19 9882,False,True,0.2857142857142857
+135.jpg,net,couleur,202 2806,2 7 55,False,False,0.8571428571428571
+135.jpg,net,gris,202 2806,550 55,False,False,1.0
+135.jpg,net,binaire,202 2806,,False,False,1.0
+135.jpg,net,netteté,202 2806,522 7 5,False,False,0.7142857142857143
+135.jpg,net,fine-tuné,202 2806,20 38953,False,False,0.7142857142857143
+135.jpg,net,fine-tuné + secours,202 2806,20 1853,False,True,0.5714285714285714
+135.jpg,flou moyen,couleur,202 2806,,False,False,1.0
+135.jpg,flou moyen,gris,202 2806,,False,False,1.0
+135.jpg,flou moyen,binaire,202 2806,,False,False,1.0
+135.jpg,flou moyen,netteté,202 2806,,False,False,1.0
+135.jpg,flou moyen,fine-tuné,202 2806,171 293,False,True,0.8571428571428571
+135.jpg,flou moyen,fine-tuné + secours,202 2806,171 293,False,True,0.8571428571428571
+136.jpg,net,couleur,169 7882,169 7882 825,False,False,0.42857142857142855
+136.jpg,net,gris,169 7882,69 7 882 5 6,False,False,0.42857142857142855
+136.jpg,net,binaire,169 7882,1 39 882 00 59 8,False,False,1.0
+136.jpg,net,netteté,169 7882,169 7882 9,False,False,0.14285714285714285
+136.jpg,net,fine-tuné,169 7882,168 82,False,False,0.2857142857142857
+136.jpg,net,fine-tuné + secours,169 7882,168 82,False,False,0.2857142857142857
+136.jpg,flou moyen,couleur,169 7882,169 7882,True,True,0.0
+136.jpg,flou moyen,gris,169 7882,189 7882,False,True,0.14285714285714285
+136.jpg,flou moyen,binaire,169 7882,,False,False,1.0
+136.jpg,flou moyen,netteté,169 7882,169 7882,True,True,0.0
+136.jpg,flou moyen,fine-tuné,169 7882,1608 82,False,False,0.2857142857142857
+136.jpg,flou moyen,fine-tuné + secours,169 7882,169 7882,True,True,0.0
+137.jpg,net,couleur,171 9931,71 9931,False,True,0.14285714285714285
+137.jpg,net,gris,171 9931,171 9931,True,True,0.0
+137.jpg,net,binaire,171 9931,111 7 9931,False,False,0.2857142857142857
+137.jpg,net,netteté,171 9931,171 9931,True,True,0.0
+137.jpg,net,fine-tuné,171 9931,11 9883,False,True,0.5714285714285714
+137.jpg,net,fine-tuné + secours,171 9931,11 9883,False,True,0.5714285714285714
+137.jpg,flou moyen,couleur,171 9931,0,False,False,1.0
+137.jpg,flou moyen,gris,171 9931,07 9,False,False,0.7142857142857143
+137.jpg,flou moyen,binaire,171 9931,0 775,False,False,0.8571428571428571
+137.jpg,flou moyen,netteté,171 9931,0,False,False,1.0
+137.jpg,flou moyen,fine-tuné,171 9931,170 889,False,True,0.7142857142857143
+137.jpg,flou moyen,fine-tuné + secours,171 9931,170 889,False,True,0.7142857142857143
+138.jpg,net,couleur,171 9931,171 993,False,True,0.14285714285714285
+138.jpg,net,gris,171 9931,171 9931,True,True,0.0
+138.jpg,net,binaire,171 9931,111,False,False,0.5714285714285714
+138.jpg,net,netteté,171 9931,171 093,False,True,0.2857142857142857
+138.jpg,net,fine-tuné,171 9931,111 3893,False,True,0.5714285714285714
+138.jpg,net,fine-tuné + secours,171 9931,111 3893,False,True,0.5714285714285714
+138.jpg,flou moyen,couleur,171 9931,,False,False,1.0
+138.jpg,flou moyen,gris,171 9931,,False,False,1.0
+138.jpg,flou moyen,binaire,171 9931,,False,False,1.0
+138.jpg,flou moyen,netteté,171 9931,,False,False,1.0
+138.jpg,flou moyen,fine-tuné,171 9931,171,False,False,0.5714285714285714
+138.jpg,flou moyen,fine-tuné + secours,171 9931,171,False,False,0.5714285714285714
+139.jpg,net,couleur,171 9931,61 9931,False,True,0.2857142857142857
+139.jpg,net,gris,171 9931,961 993,False,True,0.42857142857142855
+139.jpg,net,binaire,171 9931,931,False,False,0.5714285714285714
+139.jpg,net,netteté,171 9931,91 9931,False,True,0.2857142857142857
+139.jpg,net,fine-tuné,171 9931,11 993,False,True,0.2857142857142857
+139.jpg,net,fine-tuné + secours,171 9931,11 993,False,True,0.2857142857142857
+139.jpg,flou moyen,couleur,171 9931,,False,False,1.0
+139.jpg,flou moyen,gris,171 9931,,False,False,1.0
+139.jpg,flou moyen,binaire,171 9931,,False,False,1.0
+139.jpg,flou moyen,netteté,171 9931,,False,False,1.0
+139.jpg,flou moyen,fine-tuné,171 9931,90 9899,False,True,0.8571428571428571
+139.jpg,flou moyen,fine-tuné + secours,171 9931,90 9899,False,True,0.8571428571428571
+14.jpg,net,couleur,138 9497,138 9497 0,False,False,0.14285714285714285
+14.jpg,net,gris,138 9497,138 9497,True,True,0.0
+14.jpg,net,binaire,138 9497,138 39497,False,False,0.14285714285714285
+14.jpg,net,netteté,138 9497,138 9497,True,True,0.0
+14.jpg,net,fine-tuné,138 9497,13,False,False,0.7142857142857143
+14.jpg,net,fine-tuné + secours,138 9497,13,False,False,0.7142857142857143
+14.jpg,flou moyen,couleur,138 9497,138319497,False,False,0.2857142857142857
+14.jpg,flou moyen,gris,138 9497,138 19497,False,False,0.14285714285714285
+14.jpg,flou moyen,binaire,138 9497,9 97 13,False,False,0.8571428571428571
+14.jpg,flou moyen,netteté,138 9497,13839497,False,False,0.14285714285714285
+14.jpg,flou moyen,fine-tuné,138 9497,138 898,False,True,0.42857142857142855
+14.jpg,flou moyen,fine-tuné + secours,138 9497,138 898,False,True,0.42857142857142855
+141.jpg,net,couleur,171 9931,171 9931,True,True,0.0
+141.jpg,net,gris,171 9931,17 9931,False,True,0.14285714285714285
+141.jpg,net,binaire,171 9931,1,False,False,0.8571428571428571
+141.jpg,net,netteté,171 9931,171 9931,True,True,0.0
+141.jpg,net,fine-tuné,171 9931,171 3573,False,True,0.5714285714285714
+141.jpg,net,fine-tuné + secours,171 9931,171 3573,False,True,0.5714285714285714
+141.jpg,flou moyen,couleur,171 9931,993,False,False,0.5714285714285714
+141.jpg,flou moyen,gris,171 9931,4 993,False,False,0.5714285714285714
+141.jpg,flou moyen,binaire,171 9931,0,False,False,1.0
+141.jpg,flou moyen,netteté,171 9931,993,False,False,0.5714285714285714
+141.jpg,flou moyen,fine-tuné,171 9931,173 7893,False,True,0.5714285714285714
+141.jpg,flou moyen,fine-tuné + secours,171 9931,173 7893,False,True,0.5714285714285714
+15.jpg,net,couleur,82 7707,82 7707,True,True,0.0
+15.jpg,net,gris,82 7707,8 3707,False,False,0.3333333333333333
+15.jpg,net,binaire,82 7707,82 7707,True,True,0.0
+15.jpg,net,netteté,82 7707,82 7707,True,True,0.0
+15.jpg,net,fine-tuné,82 7707,87222,False,False,0.6666666666666666
+15.jpg,net,fine-tuné + secours,82 7707,82 7707,True,True,0.0
+15.jpg,flou moyen,couleur,82 7707,8 37707,False,False,0.16666666666666666
+15.jpg,flou moyen,gris,82 7707,82 7707,True,True,0.0
+15.jpg,flou moyen,binaire,82 7707,17707,False,False,0.3333333333333333
+15.jpg,flou moyen,netteté,82 7707,82 7707,True,True,0.0
+15.jpg,flou moyen,fine-tuné,82 7707,8722,False,False,0.6666666666666666
+15.jpg,flou moyen,fine-tuné + secours,82 7707,8722,False,False,0.6666666666666666
+16.jpg,net,couleur,95 7887,95 7087,False,True,0.16666666666666666
+16.jpg,net,gris,95 7887,95 10,False,False,0.6666666666666666
+16.jpg,net,binaire,95 7887,95 7807,False,True,0.16666666666666666
+16.jpg,net,netteté,95 7887,95 7087,False,True,0.16666666666666666
+16.jpg,net,fine-tuné,95 7887,95 883,False,True,0.3333333333333333
+16.jpg,net,fine-tuné + secours,95 7887,95 883,False,True,0.3333333333333333
+16.jpg,flou moyen,couleur,95 7887,95318,False,False,0.5
+16.jpg,flou moyen,gris,95 7887,95 391,False,True,0.6666666666666666
+16.jpg,flou moyen,binaire,95 7887,,False,False,1.0
+16.jpg,flou moyen,netteté,95 7887,95 188,False,True,0.3333333333333333
+16.jpg,flou moyen,fine-tuné,95 7887,95 883,False,True,0.3333333333333333
+16.jpg,flou moyen,fine-tuné + secours,95 7887,95 883,False,True,0.3333333333333333
+17.jpg,net,couleur,107 3521,57 3521,False,True,0.2857142857142857
+17.jpg,net,gris,107 3521,0 57 352,False,False,0.42857142857142855
+17.jpg,net,binaire,107 3521,07 3521,False,True,0.14285714285714285
+17.jpg,net,netteté,107 3521,57 3521,False,True,0.2857142857142857
+17.jpg,net,fine-tuné,107 3521,1223,False,False,0.7142857142857143
+17.jpg,net,fine-tuné + secours,107 3521,57 3521,False,True,0.2857142857142857
+17.jpg,flou moyen,couleur,107 3521,107 3521,True,True,0.0
+17.jpg,flou moyen,gris,107 3521,107 352,False,True,0.14285714285714285
+17.jpg,flou moyen,binaire,107 3521,107 3521,True,True,0.0
+17.jpg,flou moyen,netteté,107 3521,107 3520,False,True,0.14285714285714285
+17.jpg,flou moyen,fine-tuné,107 3521,107 323,False,True,0.2857142857142857
+17.jpg,flou moyen,fine-tuné + secours,107 3521,107 323,False,True,0.2857142857142857
+18.jpg,net,couleur,145 388,1453388,False,False,0.16666666666666666
+18.jpg,net,gris,145 388,533388,False,False,0.5
+18.jpg,net,binaire,145 388,8,False,False,0.8333333333333334
+18.jpg,net,netteté,145 388,14537 388,False,False,0.3333333333333333
+18.jpg,net,fine-tuné,145 388,145 98,False,False,0.3333333333333333
+18.jpg,net,fine-tuné + secours,145 388,145 948,False,True,0.3333333333333333
+18.jpg,flou moyen,couleur,145 388,053 7188,False,True,0.6666666666666666
+18.jpg,flou moyen,gris,145 388,554 188,False,True,0.6666666666666666
+18.jpg,flou moyen,binaire,145 388,,False,False,1.0
+18.jpg,flou moyen,netteté,145 388,553 7188,False,True,0.6666666666666666
+18.jpg,flou moyen,fine-tuné,145 388,15 98,False,False,0.5
+18.jpg,flou moyen,fine-tuné + secours,145 388,053 7188,False,True,0.6666666666666666
+19.jpg,net,couleur,132 8299,132 8299,True,True,0.0
+19.jpg,net,gris,132 8299,132 8299,True,True,0.0
+19.jpg,net,binaire,132 8299,132 8299,True,True,0.0
+19.jpg,net,netteté,132 8299,132 8299,True,True,0.0
+19.jpg,net,fine-tuné,132 8299,132 1883,False,True,0.5714285714285714
+19.jpg,net,fine-tuné + secours,132 8299,132 1883,False,True,0.5714285714285714
+19.jpg,flou moyen,couleur,132 8299,132 8299,True,True,0.0
+19.jpg,flou moyen,gris,132 8299,3 8392,False,False,0.5714285714285714
+19.jpg,flou moyen,binaire,132 8299,132 829,False,True,0.14285714285714285
+19.jpg,flou moyen,netteté,132 8299,132 8299,True,True,0.0
+19.jpg,flou moyen,fine-tuné,132 8299,1323,False,False,0.5714285714285714
+19.jpg,flou moyen,fine-tuné + secours,132 8299,132 8299,True,True,0.0
+2.jpg,net,couleur,187 5886,01 555,False,True,0.8571428571428571
+2.jpg,net,gris,187 5886,07 555,False,True,0.7142857142857143
+2.jpg,net,binaire,187 5886,157 5552,False,True,0.5714285714285714
+2.jpg,net,netteté,187 5886,07 5555,False,True,0.7142857142857143
+2.jpg,net,fine-tuné,187 5886,187 968,False,True,0.42857142857142855
+2.jpg,net,fine-tuné + secours,187 5886,187 968,False,True,0.42857142857142855
+2.jpg,flou moyen,couleur,187 5886,,False,False,1.0
+2.jpg,flou moyen,gris,187 5886,,False,False,1.0
+2.jpg,flou moyen,binaire,187 5886,,False,False,1.0
+2.jpg,flou moyen,netteté,187 5886,,False,False,1.0
+2.jpg,flou moyen,fine-tuné,187 5886,101 393,False,True,0.8571428571428571
+2.jpg,flou moyen,fine-tuné + secours,187 5886,101 393,False,True,0.8571428571428571
+20.jpg,net,couleur,150 8207,150 8207,True,True,0.0
+20.jpg,net,gris,150 8207,150 8207,True,True,0.0
+20.jpg,net,binaire,150 8207,150 8207,True,True,0.0
+20.jpg,net,netteté,150 8207,150 8207,True,True,0.0
+20.jpg,net,fine-tuné,150 8207,150,False,False,0.5714285714285714
+20.jpg,net,fine-tuné + secours,150 8207,150 8207,True,True,0.0
+20.jpg,flou moyen,couleur,150 8207,,False,False,1.0
+20.jpg,flou moyen,gris,150 8207,150,False,False,0.5714285714285714
+20.jpg,flou moyen,binaire,150 8207,,False,False,1.0
+20.jpg,flou moyen,netteté,150 8207,502,False,False,0.5714285714285714
+20.jpg,flou moyen,fine-tuné,150 8207,150 9390,False,True,0.5714285714285714
+20.jpg,flou moyen,fine-tuné + secours,150 8207,150 9390,False,True,0.5714285714285714
+21.jpg,net,couleur,117 3576,17 35,False,False,0.42857142857142855
+21.jpg,net,gris,117 3576,1 350,False,False,0.5714285714285714
+21.jpg,net,binaire,117 3576,117 3,False,False,0.42857142857142855
+21.jpg,net,netteté,117 3576,17 35,False,False,0.42857142857142855
+21.jpg,net,fine-tuné,117 3576,177 8526,False,True,0.42857142857142855
+21.jpg,net,fine-tuné + secours,117 3576,177 8526,False,True,0.42857142857142855
+21.jpg,flou moyen,couleur,117 3576,,False,False,1.0
+21.jpg,flou moyen,gris,117 3576,1,False,False,0.8571428571428571
+21.jpg,flou moyen,binaire,117 3576,,False,False,1.0
+21.jpg,flou moyen,netteté,117 3576,7 5,False,False,0.7142857142857143
+21.jpg,flou moyen,fine-tuné,117 3576,177 8739,False,True,0.7142857142857143
+21.jpg,flou moyen,fine-tuné + secours,117 3576,177 8739,False,True,0.7142857142857143
+22.jpg,net,couleur,69 18,9 1,False,False,0.5
+22.jpg,net,gris,69 18,9 8,False,False,0.5
+22.jpg,net,binaire,69 18,,False,False,1.0
+22.jpg,net,netteté,69 18,69 18,True,False,0.0
+22.jpg,net,fine-tuné,69 18,69 8,False,False,0.25
+22.jpg,net,fine-tuné + secours,69 18,6988,False,False,0.25
+22.jpg,flou moyen,couleur,69 18,69,False,False,0.5
+22.jpg,flou moyen,gris,69 18,169,False,False,0.75
+22.jpg,flou moyen,binaire,69 18,5,False,False,1.0
+22.jpg,flou moyen,netteté,69 18,69,False,False,0.5
+22.jpg,flou moyen,fine-tuné,69 18,169898,False,False,0.75
+22.jpg,flou moyen,fine-tuné + secours,69 18,169898,False,False,0.75
+23.jpg,net,couleur,165 3537,165 3537,True,True,0.0
+23.jpg,net,gris,165 3537,165 3537,True,True,0.0
+23.jpg,net,binaire,165 3537,155 3537,False,True,0.14285714285714285
+23.jpg,net,netteté,165 3537,165 3537,True,True,0.0
+23.jpg,net,fine-tuné,165 3537,165 9873,False,True,0.5714285714285714
+23.jpg,net,fine-tuné + secours,165 3537,165 9873,False,True,0.5714285714285714
+23.jpg,flou moyen,couleur,165 3537,165 3537,True,True,0.0
+23.jpg,flou moyen,gris,165 3537,165 3537,True,True,0.0
+23.jpg,flou moyen,binaire,165 3537,1 5 3537,False,False,0.14285714285714285
+23.jpg,flou moyen,netteté,165 3537,165 3537,True,True,0.0
+23.jpg,flou moyen,fine-tuné,165 3537,165 8953,False,True,0.42857142857142855
+23.jpg,flou moyen,fine-tuné + secours,165 3537,165 8953,False,True,0.42857142857142855
+24.jpg,net,couleur,176 8750,55,False,False,0.8571428571428571
+24.jpg,net,gris,176 8750,5,False,False,0.8571428571428571
+24.jpg,net,binaire,176 8750,5,False,False,0.8571428571428571
+24.jpg,net,netteté,176 8750,5,False,False,0.8571428571428571
+24.jpg,net,fine-tuné,176 8750,176 38903,False,False,0.5714285714285714
+24.jpg,net,fine-tuné + secours,176 8750,176 38903,False,False,0.5714285714285714
+24.jpg,flou moyen,couleur,176 8750,,False,False,1.0
+24.jpg,flou moyen,gris,176 8750,,False,False,1.0
+24.jpg,flou moyen,binaire,176 8750,,False,False,1.0
+24.jpg,flou moyen,netteté,176 8750,,False,False,1.0
+24.jpg,flou moyen,fine-tuné,176 8750,1606 303,False,False,0.7142857142857143
+24.jpg,flou moyen,fine-tuné + secours,176 8750,166 3803,False,True,0.7142857142857143
+25.jpg,net,couleur,145 9254,145 0 57,False,False,0.42857142857142855
+25.jpg,net,gris,145 9254,145 0 7,False,False,0.5714285714285714
+25.jpg,net,binaire,145 9254,145 02 7,False,False,0.42857142857142855
+25.jpg,net,netteté,145 9254,145 0 57,False,False,0.42857142857142855
+25.jpg,net,fine-tuné,145 9254,1,False,False,0.8571428571428571
+25.jpg,net,fine-tuné + secours,145 9254,1,False,False,0.8571428571428571
+25.jpg,flou moyen,couleur,145 9254,15319257,False,False,0.5714285714285714
+25.jpg,flou moyen,gris,145 9254,5 9 55,False,False,0.5714285714285714
+25.jpg,flou moyen,binaire,145 9254,,False,False,1.0
+25.jpg,flou moyen,netteté,145 9254,14539257,False,False,0.2857142857142857
+25.jpg,flou moyen,fine-tuné,145 9254,145 954,False,True,0.14285714285714285
+25.jpg,flou moyen,fine-tuné + secours,145 9254,145 954,False,True,0.14285714285714285
+26.jpg,net,couleur,152 4526,152 4526,True,True,0.0
+26.jpg,net,gris,152 4526,5 2 4526,False,False,0.14285714285714285
+26.jpg,net,binaire,152 4526,152 4526,True,True,0.0
+26.jpg,net,netteté,152 4526,152 4526,True,True,0.0
+26.jpg,net,fine-tuné,152 4526,152 36,False,False,0.42857142857142855
+26.jpg,net,fine-tuné + secours,152 4526,152 4526,True,True,0.0
+26.jpg,flou moyen,couleur,152 4526,1523745 6,False,False,0.42857142857142855
+26.jpg,flou moyen,gris,152 4526,152 4526,True,True,0.0
+26.jpg,flou moyen,binaire,152 4526,12 453,False,True,0.42857142857142855
+26.jpg,flou moyen,netteté,152 4526,15234526,False,False,0.14285714285714285
+26.jpg,flou moyen,fine-tuné,152 4526,1562 246,False,False,0.5714285714285714
+26.jpg,flou moyen,fine-tuné + secours,152 4526,1562 246,False,False,0.5714285714285714
+27.jpg,net,couleur,120 5101,120 5101,True,True,0.0
+27.jpg,net,gris,120 5101,120 0,False,False,0.42857142857142855
+27.jpg,net,binaire,120 5101,120 5101,True,True,0.0
+27.jpg,net,netteté,120 5101,125 515,False,True,0.42857142857142855
+27.jpg,net,fine-tuné,120 5101,122 991,False,True,0.5714285714285714
+27.jpg,net,fine-tuné + secours,120 5101,122 991,False,True,0.5714285714285714
+27.jpg,flou moyen,couleur,120 5101,120 5101,True,True,0.0
+27.jpg,flou moyen,gris,120 5101,120 510,False,True,0.14285714285714285
+27.jpg,flou moyen,binaire,120 5101,5,False,False,0.8571428571428571
+27.jpg,flou moyen,netteté,120 5101,120 5101,True,True,0.0
+27.jpg,flou moyen,fine-tuné,120 5101,1208 991,False,False,0.42857142857142855
+27.jpg,flou moyen,fine-tuné + secours,120 5101,120 5101,True,True,0.0
+28.jpg,net,couleur,194 6147,9 6 7,False,False,0.5714285714285714
+28.jpg,net,gris,194 6147,59 6 7,False,False,0.5714285714285714
+28.jpg,net,binaire,194 6147,9 87,False,False,0.7142857142857143
+28.jpg,net,netteté,194 6147,194 6 7,False,False,0.2857142857142857
+28.jpg,net,fine-tuné,194 6147,10 8942,False,True,0.7142857142857143
+28.jpg,net,fine-tuné + secours,194 6147,10 8942,False,True,0.7142857142857143
+28.jpg,flou moyen,couleur,194 6147,1 57,False,False,0.7142857142857143
+28.jpg,flou moyen,gris,194 6147,,False,False,1.0
+28.jpg,flou moyen,binaire,194 6147,5,False,False,1.0
+28.jpg,flou moyen,netteté,194 6147,57,False,False,0.8571428571428571
+28.jpg,flou moyen,fine-tuné,194 6147,11,False,False,0.7142857142857143
+28.jpg,flou moyen,fine-tuné + secours,194 6147,12,False,False,0.8571428571428571
+29.jpg,net,couleur,93 2475,93 24,False,False,0.3333333333333333
+29.jpg,net,gris,93 2475,5,False,False,0.8333333333333334
+29.jpg,net,binaire,93 2475,333 2 5,False,False,0.6666666666666666
+29.jpg,net,netteté,93 2475,03205,False,False,0.5
+29.jpg,net,fine-tuné,93 2475,9,False,False,0.8333333333333334
+29.jpg,net,fine-tuné + secours,93 2475,9,False,False,0.8333333333333334
+29.jpg,flou moyen,couleur,93 2475,0 4,False,False,0.8333333333333334
+29.jpg,flou moyen,gris,93 2475,,False,False,1.0
+29.jpg,flou moyen,binaire,93 2475,,False,False,1.0
+29.jpg,flou moyen,netteté,93 2475,8,False,False,1.0
+29.jpg,flou moyen,fine-tuné,93 2475,991893,False,False,0.8333333333333334
+29.jpg,flou moyen,fine-tuné + secours,93 2475,991893,False,False,0.8333333333333334
+3.jpg,net,couleur,34 8705,34 8705,True,True,0.0
+3.jpg,net,gris,34 8705,34 3 8705,False,False,0.16666666666666666
+3.jpg,net,binaire,34 8705,34 538705,False,False,0.3333333333333333
+3.jpg,net,netteté,34 8705,34 8705,True,True,0.0
+3.jpg,net,fine-tuné,34 8705,134 3056,False,True,0.6666666666666666
+3.jpg,net,fine-tuné + secours,34 8705,134 3056,False,True,0.6666666666666666
+3.jpg,flou moyen,couleur,34 8705,3488705,False,False,0.16666666666666666
+3.jpg,flou moyen,gris,34 8705,3408205,False,False,0.3333333333333333
+3.jpg,flou moyen,binaire,34 8705,0,False,False,0.8333333333333334
+3.jpg,flou moyen,netteté,34 8705,343 8705,False,True,0.16666666666666666
+3.jpg,flou moyen,fine-tuné,34 8705,94 9366,False,True,0.8333333333333334
+3.jpg,flou moyen,fine-tuné + secours,34 8705,94 9366,False,True,0.8333333333333334
+30.jpg,net,couleur,158 7260,,False,False,1.0
+30.jpg,net,gris,158 7260,,False,False,1.0
+30.jpg,net,binaire,158 7260,,False,False,1.0
+30.jpg,net,netteté,158 7260,,False,False,1.0
+30.jpg,net,fine-tuné,158 7260,1803 1689,False,False,0.8571428571428571
+30.jpg,net,fine-tuné + secours,158 7260,1803 91089,False,False,1.0
+30.jpg,flou moyen,couleur,158 7260,,False,False,1.0
+30.jpg,flou moyen,gris,158 7260,,False,False,1.0
+30.jpg,flou moyen,binaire,158 7260,,False,False,1.0
+30.jpg,flou moyen,netteté,158 7260,,False,False,1.0
+30.jpg,flou moyen,fine-tuné,158 7260,183 3469,False,True,0.7142857142857143
+30.jpg,flou moyen,fine-tuné + secours,158 7260,183 3469,False,True,0.7142857142857143
+31.jpg,net,couleur,149 1332,749 133,False,True,0.2857142857142857
+31.jpg,net,gris,149 1332,77733,False,False,0.7142857142857143
+31.jpg,net,binaire,149 1332,149 133,False,True,0.14285714285714285
+31.jpg,net,netteté,149 1332,7497133,False,False,0.42857142857142855
+31.jpg,net,fine-tuné,149 1332,19,False,False,0.7142857142857143
+31.jpg,net,fine-tuné + secours,149 1332,749 133,False,True,0.2857142857142857
+31.jpg,flou moyen,couleur,149 1332,49 1332,False,True,0.14285714285714285
+31.jpg,flou moyen,gris,149 1332,9 133,False,False,0.42857142857142855
+31.jpg,flou moyen,binaire,149 1332,31,False,False,0.8571428571428571
+31.jpg,flou moyen,netteté,149 1332,49 1332,False,True,0.14285714285714285
+31.jpg,flou moyen,fine-tuné,149 1332,19 3723,False,True,0.5714285714285714
+31.jpg,flou moyen,fine-tuné + secours,149 1332,19 3723,False,True,0.5714285714285714
+32.jpg,net,couleur,121 5718,21 5718,False,True,0.14285714285714285
+32.jpg,net,gris,121 5718,521 5718,False,True,0.14285714285714285
+32.jpg,net,binaire,121 5718,121 5718,True,True,0.0
+32.jpg,net,netteté,121 5718,21 5718,False,True,0.14285714285714285
+32.jpg,net,fine-tuné,121 5718,17 159,False,True,0.5714285714285714
+32.jpg,net,fine-tuné + secours,121 5718,17 159,False,True,0.5714285714285714
+32.jpg,flou moyen,couleur,121 5718,5,False,False,0.8571428571428571
+32.jpg,flou moyen,gris,121 5718,,False,False,1.0
+32.jpg,flou moyen,binaire,121 5718,,False,False,1.0
+32.jpg,flou moyen,netteté,121 5718,58,False,False,0.7142857142857143
+32.jpg,flou moyen,fine-tuné,121 5718,127 168,False,True,0.42857142857142855
+32.jpg,flou moyen,fine-tuné + secours,121 5718,127 168,False,True,0.42857142857142855
+33.jpg,net,couleur,171 3829,17173829,False,False,0.14285714285714285
+33.jpg,net,gris,171 3829,7 1 23829,False,False,0.2857142857142857
+33.jpg,net,binaire,171 3829,71 3829,False,True,0.14285714285714285
+33.jpg,net,netteté,171 3829,1171 73829,False,False,0.2857142857142857
+33.jpg,net,fine-tuné,171 3829,171 98289,False,False,0.2857142857142857
+33.jpg,net,fine-tuné + secours,171 3829,17173829,False,False,0.14285714285714285
+33.jpg,flou moyen,couleur,171 3829,71 3829,False,True,0.14285714285714285
+33.jpg,flou moyen,gris,171 3829,713829,False,False,0.14285714285714285
+33.jpg,flou moyen,binaire,171 3829,,False,False,1.0
+33.jpg,flou moyen,netteté,171 3829,713 3829,False,True,0.2857142857142857
+33.jpg,flou moyen,fine-tuné,171 3829,171 38,False,False,0.2857142857142857
+33.jpg,flou moyen,fine-tuné + secours,171 3829,71 3829,False,True,0.14285714285714285
+34.jpg,net,couleur,167 7437,167 7437,True,True,0.0
+34.jpg,net,gris,167 7437,167 33 7437,False,False,0.2857142857142857
+34.jpg,net,binaire,167 7437,167 7437,True,True,0.0
+34.jpg,net,netteté,167 7437,167 7437,True,True,0.0
+34.jpg,net,fine-tuné,167 7437,167 1873,False,True,0.5714285714285714
+34.jpg,net,fine-tuné + secours,167 7437,167 1873,False,True,0.5714285714285714
+34.jpg,flou moyen,couleur,167 7437,167 737,False,True,0.14285714285714285
+34.jpg,flou moyen,gris,167 7437,162 7037,False,True,0.2857142857142857
+34.jpg,flou moyen,binaire,167 7437,1 77,False,False,0.5714285714285714
+34.jpg,flou moyen,netteté,167 7437,167 737,False,True,0.14285714285714285
+34.jpg,flou moyen,fine-tuné,167 7437,16,False,False,0.7142857142857143
+34.jpg,flou moyen,fine-tuné + secours,167 7437,167 737,False,True,0.14285714285714285
+35.jpg,net,couleur,98 2182,98 2182,True,True,0.0
+35.jpg,net,gris,98 2182,28 2183,False,True,0.3333333333333333
+35.jpg,net,binaire,98 2182,8 218,False,False,0.3333333333333333
+35.jpg,net,netteté,98 2182,98 2182,True,True,0.0
+35.jpg,net,fine-tuné,98 2182,198 8782,False,True,0.5
+35.jpg,net,fine-tuné + secours,98 2182,198 8782,False,True,0.5
+35.jpg,flou moyen,couleur,98 2182,98 2182,True,True,0.0
+35.jpg,flou moyen,gris,98 2182,9832182,False,False,0.16666666666666666
+35.jpg,flou moyen,binaire,98 2182,0 22,False,False,0.6666666666666666
+35.jpg,flou moyen,netteté,98 2182,98 2182,True,True,0.0
+35.jpg,flou moyen,fine-tuné,98 2182,98,False,False,0.6666666666666666
+35.jpg,flou moyen,fine-tuné + secours,98 2182,98 2182,True,True,0.0
+36.jpg,net,couleur,118 2671,118 2671,True,True,0.0
+36.jpg,net,gris,118 2671,118 2671,True,True,0.0
+36.jpg,net,binaire,118 2671,118 2671,True,True,0.0
+36.jpg,net,netteté,118 2671,118 2671,True,True,0.0
+36.jpg,net,fine-tuné,118 2671,118 422,False,True,0.5714285714285714
+36.jpg,net,fine-tuné + secours,118 2671,118 422,False,True,0.5714285714285714
+36.jpg,flou moyen,couleur,118 2671,8 2670,False,False,0.42857142857142855
+36.jpg,flou moyen,gris,118 2671,2621,False,False,0.5714285714285714
+36.jpg,flou moyen,binaire,118 2671,7,False,False,0.8571428571428571
+36.jpg,flou moyen,netteté,118 2671,8 2671,False,False,0.2857142857142857
+36.jpg,flou moyen,fine-tuné,118 2671,118 1451,False,True,0.42857142857142855
+36.jpg,flou moyen,fine-tuné + secours,118 2671,118 1451,False,True,0.42857142857142855
+37.jpg,net,couleur,137 7728,688,False,False,0.8571428571428571
+37.jpg,net,gris,137 7728,6258,False,False,0.8571428571428571
+37.jpg,net,binaire,137 7728,779,False,False,0.7142857142857143
+37.jpg,net,netteté,137 7728,6888,False,False,0.8571428571428571
+37.jpg,net,fine-tuné,137 7728,71 3593,False,True,0.8571428571428571
+37.jpg,net,fine-tuné + secours,137 7728,71 3593,False,True,0.8571428571428571
+37.jpg,flou moyen,couleur,137 7728,031,False,False,0.8571428571428571
+37.jpg,flou moyen,gris,137 7728,531,False,False,0.8571428571428571
+37.jpg,flou moyen,binaire,137 7728,,False,False,1.0
+37.jpg,flou moyen,netteté,137 7728,10,False,False,0.8571428571428571
+37.jpg,flou moyen,fine-tuné,137 7728,137271,False,False,0.42857142857142855
+37.jpg,flou moyen,fine-tuné + secours,137 7728,137271,False,False,0.42857142857142855
+38.jpg,net,couleur,138 8865,138 38865,False,False,0.14285714285714285
+38.jpg,net,gris,138 8865,138 28865,False,False,0.14285714285714285
+38.jpg,net,binaire,138 8865,138 8865,True,True,0.0
+38.jpg,net,netteté,138 8865,138 33865,False,False,0.2857142857142857
+38.jpg,net,fine-tuné,138 8865,138 868,False,True,0.2857142857142857
+38.jpg,net,fine-tuné + secours,138 8865,138 868,False,True,0.2857142857142857
+38.jpg,flou moyen,couleur,138 8865,1383378865,False,False,0.42857142857142855
+38.jpg,flou moyen,gris,138 8865,138 8865,True,True,0.0
+38.jpg,flou moyen,binaire,138 8865,13 8365,False,True,0.2857142857142857
+38.jpg,flou moyen,netteté,138 8865,138378865,False,False,0.2857142857142857
+38.jpg,flou moyen,fine-tuné,138 8865,138 9658,False,True,0.42857142857142855
+38.jpg,flou moyen,fine-tuné + secours,138 8865,138 9658,False,True,0.42857142857142855
+39.jpg,net,couleur,112 8134,112 8134,True,True,0.0
+39.jpg,net,gris,112 8134,112 8134,True,True,0.0
+39.jpg,net,binaire,112 8134,112 8134,True,True,0.0
+39.jpg,net,netteté,112 8134,112 8134,True,True,0.0
+39.jpg,net,fine-tuné,112 8134,1221,False,False,0.5714285714285714
+39.jpg,net,fine-tuné + secours,112 8134,112 8134,True,True,0.0
+39.jpg,flou moyen,couleur,112 8134,1233813,False,False,0.5714285714285714
+39.jpg,flou moyen,gris,112 8134,13383,False,False,0.5714285714285714
+39.jpg,flou moyen,binaire,112 8134,403,False,False,0.8571428571428571
+39.jpg,flou moyen,netteté,112 8134,1233813,False,False,0.5714285714285714
+39.jpg,flou moyen,fine-tuné,112 8134,112 334,False,True,0.2857142857142857
+39.jpg,flou moyen,fine-tuné + secours,112 8134,112 334,False,True,0.2857142857142857
+4.jpg,net,couleur,133 6565,133 6565,True,True,0.0
+4.jpg,net,gris,133 6565,133 6565,True,True,0.0
+4.jpg,net,binaire,133 6565,133 6555,False,True,0.14285714285714285
+4.jpg,net,netteté,133 6565,133 6565,True,True,0.0
+4.jpg,net,fine-tuné,133 6565,13,False,False,0.7142857142857143
+4.jpg,net,fine-tuné + secours,133 6565,133 6565,True,True,0.0
+4.jpg,flou moyen,couleur,133 6565,133 6565,True,True,0.0
+4.jpg,flou moyen,gris,133 6565,133 6565,True,True,0.0
+4.jpg,flou moyen,binaire,133 6565,133 656,False,True,0.14285714285714285
+4.jpg,flou moyen,netteté,133 6565,133 6565,True,True,0.0
+4.jpg,flou moyen,fine-tuné,133 6565,13,False,False,0.7142857142857143
+4.jpg,flou moyen,fine-tuné + secours,133 6565,133 6565,True,True,0.0
+40.jpg,net,couleur,95 8216,95 8216,True,True,0.0
+40.jpg,net,gris,95 8216,95 9 26,False,False,0.3333333333333333
+40.jpg,net,binaire,95 8216,95 8216,True,True,0.0
+40.jpg,net,netteté,95 8216,95 8216,True,True,0.0
+40.jpg,net,fine-tuné,95 8216,96,False,False,0.6666666666666666
+40.jpg,net,fine-tuné + secours,95 8216,95 8216,True,True,0.0
+40.jpg,flou moyen,couleur,95 8216,95 8216,True,True,0.0
+40.jpg,flou moyen,gris,95 8216,95 82,False,False,0.3333333333333333
+40.jpg,flou moyen,binaire,95 8216,73733,False,False,1.0
+40.jpg,flou moyen,netteté,95 8216,95 8216,True,True,0.0
+40.jpg,flou moyen,fine-tuné,95 8216,95,False,False,0.6666666666666666
+40.jpg,flou moyen,fine-tuné + secours,95 8216,95 8216,True,True,0.0
+41.jpg,net,couleur,138 7863,138 7863,True,True,0.0
+41.jpg,net,gris,138 7863,1383 37853,False,False,0.42857142857142855
+41.jpg,net,binaire,138 7863,138 7863,True,True,0.0
+41.jpg,net,netteté,138 7863,138 7853,False,True,0.14285714285714285
+41.jpg,net,fine-tuné,138 7863,138 98653,False,False,0.2857142857142857
+41.jpg,net,fine-tuné + secours,138 7863,138 7863,True,True,0.0
+41.jpg,flou moyen,couleur,138 7863,13837863,False,False,0.14285714285714285
+41.jpg,flou moyen,gris,138 7863,8 78,False,False,0.5714285714285714
+41.jpg,flou moyen,binaire,138 7863,,False,False,1.0
+41.jpg,flou moyen,netteté,138 7863,138 37863,False,False,0.14285714285714285
+41.jpg,flou moyen,fine-tuné,138 7863,138 8658,False,True,0.42857142857142855
+41.jpg,flou moyen,fine-tuné + secours,138 7863,138 8658,False,True,0.42857142857142855
+42.jpg,net,couleur,138 6003,138 600,False,True,0.14285714285714285
+42.jpg,net,gris,138 6003,138 6003,True,True,0.0
+42.jpg,net,binaire,138 6003,138 6003,True,True,0.0
+42.jpg,net,netteté,138 6003,138 600,False,True,0.14285714285714285
+42.jpg,net,fine-tuné,138 6003,138 943,False,True,0.42857142857142855
+42.jpg,net,fine-tuné + secours,138 6003,138 943,False,True,0.42857142857142855
+42.jpg,flou moyen,couleur,138 6003,138 600,False,True,0.14285714285714285
+42.jpg,flou moyen,gris,138 6003,181600,False,False,0.42857142857142855
+42.jpg,flou moyen,binaire,138 6003,,False,False,1.0
+42.jpg,flou moyen,netteté,138 6003,138 600,False,True,0.14285714285714285
+42.jpg,flou moyen,fine-tuné,138 6003,128 990,False,True,0.5714285714285714
+42.jpg,flou moyen,fine-tuné + secours,138 6003,128 990,False,True,0.5714285714285714
+43.jpg,net,couleur,142 1527,15 7,False,False,0.5714285714285714
+43.jpg,net,gris,142 1527,1,False,False,0.8571428571428571
+43.jpg,net,binaire,142 1527,17,False,False,0.7142857142857143
+43.jpg,net,netteté,142 1527,154,False,False,0.7142857142857143
+43.jpg,net,fine-tuné,142 1527,12 852,False,True,0.42857142857142855
+43.jpg,net,fine-tuné + secours,142 1527,12 852,False,True,0.42857142857142855
+43.jpg,flou moyen,couleur,142 1527,12 1527,False,True,0.14285714285714285
+43.jpg,flou moyen,gris,142 1527,52,False,False,0.7142857142857143
+43.jpg,flou moyen,binaire,142 1527,,False,False,1.0
+43.jpg,flou moyen,netteté,142 1527,142 1527,True,True,0.0
+43.jpg,flou moyen,fine-tuné,142 1527,102 1852,False,True,0.42857142857142855
+43.jpg,flou moyen,fine-tuné + secours,142 1527,102 1852,False,True,0.42857142857142855
+44.jpg,net,couleur,155 6833,75 003,False,True,0.7142857142857143
+44.jpg,net,gris,155 6833,77505 0,False,False,0.8571428571428571
+44.jpg,net,binaire,155 6833,755 8037,False,True,0.5714285714285714
+44.jpg,net,netteté,155 6833,77,False,False,1.0
+44.jpg,net,fine-tuné,155 6833,15,False,False,0.7142857142857143
+44.jpg,net,fine-tuné + secours,155 6833,75 003,False,True,0.7142857142857143
+44.jpg,flou moyen,couleur,155 6833,1 68,False,False,0.5714285714285714
+44.jpg,flou moyen,gris,155 6833,68,False,False,0.7142857142857143
+44.jpg,flou moyen,binaire,155 6833,,False,False,1.0
+44.jpg,flou moyen,netteté,155 6833,6805,False,False,0.7142857142857143
+44.jpg,flou moyen,fine-tuné,155 6833,1553953,False,False,0.42857142857142855
+44.jpg,flou moyen,fine-tuné + secours,155 6833,1 68,False,False,0.5714285714285714
+45.jpg,net,couleur,95 4245,95 725,False,True,0.3333333333333333
+45.jpg,net,gris,95 4245,95 2,False,False,0.5
+45.jpg,net,binaire,95 4245,95 4205,False,True,0.16666666666666666
+45.jpg,net,netteté,95 4245,95 72 5,False,False,0.3333333333333333
+45.jpg,net,fine-tuné,95 4245,95 944,False,True,0.5
+45.jpg,net,fine-tuné + secours,95 4245,95 944,False,True,0.5
+45.jpg,flou moyen,couleur,95 4245,95 0,False,False,0.6666666666666666
+45.jpg,flou moyen,gris,95 4245,95 2,False,False,0.5
+45.jpg,flou moyen,binaire,95 4245,,False,False,1.0
+45.jpg,flou moyen,netteté,95 4245,95 72,False,False,0.5
+45.jpg,flou moyen,fine-tuné,95 4245,15 9444,False,True,0.6666666666666666
+45.jpg,flou moyen,fine-tuné + secours,95 4245,15 9444,False,True,0.6666666666666666
+46.jpg,net,couleur,138 6467,138 949,False,True,0.42857142857142855
+46.jpg,net,gris,138 6467,13835949,False,False,0.7142857142857143
+46.jpg,net,binaire,138 6467,138 949,False,True,0.42857142857142855
+46.jpg,net,netteté,138 6467,138 949,False,True,0.42857142857142855
+46.jpg,net,fine-tuné,138 6467,138 9894,False,True,0.5714285714285714
+46.jpg,net,fine-tuné + secours,138 6467,138 9894,False,True,0.5714285714285714
+46.jpg,flou moyen,couleur,138 6467,1383 9797,False,False,0.5714285714285714
+46.jpg,flou moyen,gris,138 6467,389097,False,False,0.5714285714285714
+46.jpg,flou moyen,binaire,138 6467,380 949,False,True,0.7142857142857143
+46.jpg,flou moyen,netteté,138 6467,1383 9497,False,False,0.42857142857142855
+46.jpg,flou moyen,fine-tuné,138 6467,138 894,False,True,0.5714285714285714
+46.jpg,flou moyen,fine-tuné + secours,138 6467,138 894,False,True,0.5714285714285714
+47.jpg,net,couleur,180 7853,155 6559,False,True,0.7142857142857143
+47.jpg,net,gris,180 7853,155 65,False,False,0.7142857142857143
+47.jpg,net,binaire,180 7853,155 6552,False,True,0.7142857142857143
+47.jpg,net,netteté,180 7853,155 655,False,True,0.7142857142857143
+47.jpg,net,fine-tuné,180 7853,1808,False,False,0.42857142857142855
+47.jpg,net,fine-tuné + secours,180 7853,155 6559,False,True,0.7142857142857143
+47.jpg,flou moyen,couleur,180 7853,180 1851,False,True,0.2857142857142857
+47.jpg,flou moyen,gris,180 7853,1071853,False,False,0.2857142857142857
+47.jpg,flou moyen,binaire,180 7853,7 3 1 55,False,False,0.8571428571428571
+47.jpg,flou moyen,netteté,180 7853,180 1853,False,True,0.14285714285714285
+47.jpg,flou moyen,fine-tuné,180 7853,180 9883,False,True,0.2857142857142857
+47.jpg,flou moyen,fine-tuné + secours,180 7853,180 9883,False,True,0.2857142857142857
+48.jpg,net,couleur,173 43,073 3,False,False,0.4
+48.jpg,net,gris,173 43,07 3,False,False,0.6
+48.jpg,net,binaire,173 43,073 3,False,False,0.4
+48.jpg,net,netteté,173 43,73 3,False,False,0.4
+48.jpg,net,fine-tuné,173 43,1778 279,False,False,1.0
+48.jpg,net,fine-tuné + secours,173 43,177 209,False,True,0.8
+48.jpg,flou moyen,couleur,173 43,,False,False,1.0
+48.jpg,flou moyen,gris,173 43,,False,False,1.0
+48.jpg,flou moyen,binaire,173 43,,False,False,1.0
+48.jpg,flou moyen,netteté,173 43,,False,False,1.0
+48.jpg,flou moyen,fine-tuné,173 43,12,False,False,0.8
+48.jpg,flou moyen,fine-tuné + secours,173 43,12,False,False,0.8
+49.jpg,net,couleur,148 1260,55,False,False,1.0
+49.jpg,net,gris,148 1260,55,False,False,1.0
+49.jpg,net,binaire,148 1260,2 1 0,False,False,0.7142857142857143
+49.jpg,net,netteté,148 1260,52 55,False,False,0.8571428571428571
+49.jpg,net,fine-tuné,148 1260,14 3690,False,True,0.5714285714285714
+49.jpg,net,fine-tuné + secours,148 1260,14 3690,False,True,0.5714285714285714
+49.jpg,flou moyen,couleur,148 1260,,False,False,1.0
+49.jpg,flou moyen,gris,148 1260,,False,False,1.0
+49.jpg,flou moyen,binaire,148 1260,,False,False,1.0
+49.jpg,flou moyen,netteté,148 1260,,False,False,1.0
+49.jpg,flou moyen,fine-tuné,148 1260,10 1953,False,True,0.7142857142857143
+49.jpg,flou moyen,fine-tuné + secours,148 1260,10 1953,False,True,0.7142857142857143
+5.jpg,net,couleur,142 1705,142 1705,True,True,0.0
+5.jpg,net,gris,142 1705,142 1705,True,True,0.0
+5.jpg,net,binaire,142 1705,142 1705,True,True,0.0
+5.jpg,net,netteté,142 1705,142 1705,True,True,0.0
+5.jpg,net,fine-tuné,142 1705,1,False,False,0.8571428571428571
+5.jpg,net,fine-tuné + secours,142 1705,142 1705,True,True,0.0
+5.jpg,flou moyen,couleur,142 1705,1 705,False,False,0.42857142857142855
+5.jpg,flou moyen,gris,142 1705,12 705,False,True,0.2857142857142857
+5.jpg,flou moyen,binaire,142 1705,,False,False,1.0
+5.jpg,flou moyen,netteté,142 1705,62 1705,False,True,0.2857142857142857
+5.jpg,flou moyen,fine-tuné,142 1705,122,False,False,0.7142857142857143
+5.jpg,flou moyen,fine-tuné + secours,142 1705,120,False,False,0.5714285714285714
+50.jpg,net,couleur,121 9413,12 913,False,True,0.2857142857142857
+50.jpg,net,gris,121 9413,98,False,False,0.8571428571428571
+50.jpg,net,binaire,121 9413,121 913,False,True,0.14285714285714285
+50.jpg,net,netteté,121 9413,5 913,False,False,0.5714285714285714
+50.jpg,net,fine-tuné,121 9413,121 393,False,True,0.42857142857142855
+50.jpg,net,fine-tuné + secours,121 9413,121 393,False,True,0.42857142857142855
+50.jpg,flou moyen,couleur,121 9413,2 9,False,False,0.7142857142857143
+50.jpg,flou moyen,gris,121 9413,9,False,False,0.8571428571428571
+50.jpg,flou moyen,binaire,121 9413,5,False,False,1.0
+50.jpg,flou moyen,netteté,121 9413,21 9,False,False,0.5714285714285714
+50.jpg,flou moyen,fine-tuné,121 9413,121 93908,False,False,0.5714285714285714
+50.jpg,flou moyen,fine-tuné + secours,121 9413,121 3908,False,True,0.5714285714285714
+51.jpg,net,couleur,108 9446,108 9,False,False,0.42857142857142855
+51.jpg,net,gris,108 9446,55 6,False,False,0.8571428571428571
+51.jpg,net,binaire,108 9446,108 9,False,False,0.42857142857142855
+51.jpg,net,netteté,108 9446,100 9,False,False,0.5714285714285714
+51.jpg,net,fine-tuné,108 9446,18 9689,False,True,0.5714285714285714
+51.jpg,net,fine-tuné + secours,108 9446,18 9689,False,True,0.5714285714285714
+51.jpg,flou moyen,couleur,108 9446,108 9 6,False,False,0.2857142857142857
+51.jpg,flou moyen,gris,108 9446,109,False,False,0.5714285714285714
+51.jpg,flou moyen,binaire,108 9446,,False,False,1.0
+51.jpg,flou moyen,netteté,108 9446,108 9 6,False,False,0.2857142857142857
+51.jpg,flou moyen,fine-tuné,108 9446,10 998,False,True,0.5714285714285714
+51.jpg,flou moyen,fine-tuné + secours,108 9446,10 998,False,True,0.5714285714285714
+52.jpg,net,couleur,174 3289,174 3289,True,True,0.0
+52.jpg,net,gris,174 3289,17 3289,False,True,0.14285714285714285
+52.jpg,net,binaire,174 3289,124 3289,False,True,0.14285714285714285
+52.jpg,net,netteté,174 3289,174 3289,True,True,0.0
+52.jpg,net,fine-tuné,174 3289,74 8929,False,True,0.5714285714285714
+52.jpg,net,fine-tuné + secours,174 3289,74 8929,False,True,0.5714285714285714
+52.jpg,flou moyen,couleur,174 3289,,False,False,1.0
+52.jpg,flou moyen,gris,174 3289,571,False,False,0.8571428571428571
+52.jpg,flou moyen,binaire,174 3289,7,False,False,0.8571428571428571
+52.jpg,flou moyen,netteté,174 3289,10 7,False,False,0.8571428571428571
+52.jpg,flou moyen,fine-tuné,174 3289,178 8583,False,True,0.5714285714285714
+52.jpg,flou moyen,fine-tuné + secours,174 3289,178 8583,False,True,0.5714285714285714
+53.jpg,net,couleur,190 1578,190 1578,True,True,0.0
+53.jpg,net,gris,190 1578,190 1578,True,True,0.0
+53.jpg,net,binaire,190 1578,190 1578,True,True,0.0
+53.jpg,net,netteté,190 1578,19 1578,False,True,0.14285714285714285
+53.jpg,net,fine-tuné,190 1578,190 9868,False,True,0.42857142857142855
+53.jpg,net,fine-tuné + secours,190 1578,190 9868,False,True,0.42857142857142855
+53.jpg,flou moyen,couleur,190 1578,190 157,False,True,0.14285714285714285
+53.jpg,flou moyen,gris,190 1578,100 15,False,False,0.42857142857142855
+53.jpg,flou moyen,binaire,190 1578,,False,False,1.0
+53.jpg,flou moyen,netteté,190 1578,190 1578,True,True,0.0
+53.jpg,flou moyen,fine-tuné,190 1578,190 9858,False,True,0.42857142857142855
+53.jpg,flou moyen,fine-tuné + secours,190 1578,190 9858,False,True,0.42857142857142855
+54.jpg,net,couleur,118 8650,518 38650,False,False,0.2857142857142857
+54.jpg,net,gris,118 8650,578 378650,False,False,0.5714285714285714
+54.jpg,net,binaire,118 8650,1180 78650,False,False,0.2857142857142857
+54.jpg,net,netteté,118 8650,08378650,False,False,0.5714285714285714
+54.jpg,net,fine-tuné,118 8650,1318 650,False,False,0.2857142857142857
+54.jpg,net,fine-tuné + secours,118 8650,118 9650,False,True,0.14285714285714285
+54.jpg,flou moyen,couleur,118 8650,,False,False,1.0
+54.jpg,flou moyen,gris,118 8650,8,False,False,0.8571428571428571
+54.jpg,flou moyen,binaire,118 8650,,False,False,1.0
+54.jpg,flou moyen,netteté,118 8650,5,False,False,0.8571428571428571
+54.jpg,flou moyen,fine-tuné,118 8650,120 8650,False,True,0.2857142857142857
+54.jpg,flou moyen,fine-tuné + secours,118 8650,120 8650,False,True,0.2857142857142857
+55.jpg,net,couleur,81 5195,,False,False,1.0
+55.jpg,net,gris,81 5195,,False,False,1.0
+55.jpg,net,binaire,81 5195,77,False,False,1.0
+55.jpg,net,netteté,81 5195,2,False,False,1.0
+55.jpg,net,fine-tuné,81 5195,77 869,False,True,0.8333333333333334
+55.jpg,net,fine-tuné + secours,81 5195,77 869,False,True,0.8333333333333334
+55.jpg,flou moyen,couleur,81 5195,,False,False,1.0
+55.jpg,flou moyen,gris,81 5195,,False,False,1.0
+55.jpg,flou moyen,binaire,81 5195,1,False,False,0.8333333333333334
+55.jpg,flou moyen,netteté,81 5195,,False,False,1.0
+55.jpg,flou moyen,fine-tuné,81 5195,909 399,False,True,0.8333333333333334
+55.jpg,flou moyen,fine-tuné + secours,81 5195,909 399,False,True,0.8333333333333334
+56.jpg,net,couleur,155 4050,155 4050,True,True,0.0
+56.jpg,net,gris,155 4050,155 4050,True,True,0.0
+56.jpg,net,binaire,155 4050,155 4050,True,True,0.0
+56.jpg,net,netteté,155 4050,155 4050,True,True,0.0
+56.jpg,net,fine-tuné,155 4050,155 953,False,True,0.42857142857142855
+56.jpg,net,fine-tuné + secours,155 4050,155 953,False,True,0.42857142857142855
+56.jpg,flou moyen,couleur,155 4050,1553 4050,False,False,0.14285714285714285
+56.jpg,flou moyen,gris,155 4050,5 050,False,False,0.42857142857142855
+56.jpg,flou moyen,binaire,155 4050,,False,False,1.0
+56.jpg,flou moyen,netteté,155 4050,1553 4050,False,False,0.14285714285714285
+56.jpg,flou moyen,fine-tuné,155 4050,155 950,False,True,0.2857142857142857
+56.jpg,flou moyen,fine-tuné + secours,155 4050,155 950,False,True,0.2857142857142857
+57.jpg,net,couleur,113 1398,113 1398,True,True,0.0
+57.jpg,net,gris,113 1398,113 1398,True,True,0.0
+57.jpg,net,binaire,113 1398,113 1398,True,True,0.0
+57.jpg,net,netteté,113 1398,113 1398,True,True,0.0
+57.jpg,net,fine-tuné,113 1398,156 259,False,True,0.7142857142857143
+57.jpg,net,fine-tuné + secours,113 1398,156 259,False,True,0.7142857142857143
+57.jpg,flou moyen,couleur,113 1398,,False,False,1.0
+57.jpg,flou moyen,gris,113 1398,,False,False,1.0
+57.jpg,flou moyen,binaire,113 1398,,False,False,1.0
+57.jpg,flou moyen,netteté,113 1398,,False,False,1.0
+57.jpg,flou moyen,fine-tuné,113 1398,212 39,False,False,0.5714285714285714
+57.jpg,flou moyen,fine-tuné + secours,113 1398,1212 39,False,False,0.5714285714285714
+58.jpg,net,couleur,135 8168,135 8168,True,True,0.0
+58.jpg,net,gris,135 8168,135 8160,False,True,0.14285714285714285
+58.jpg,net,binaire,135 8168,135 8168,True,True,0.0
+58.jpg,net,netteté,135 8168,135 8168,True,True,0.0
+58.jpg,net,fine-tuné,135 8168,135 9868,False,True,0.2857142857142857
+58.jpg,net,fine-tuné + secours,135 8168,135 9868,False,True,0.2857142857142857
+58.jpg,flou moyen,couleur,135 8168,135 8168,True,True,0.0
+58.jpg,flou moyen,gris,135 8168,135 8168,True,True,0.0
+58.jpg,flou moyen,binaire,135 8168,,False,False,1.0
+58.jpg,flou moyen,netteté,135 8168,135 8168,True,True,0.0
+58.jpg,flou moyen,fine-tuné,135 8168,135 988,False,True,0.42857142857142855
+58.jpg,flou moyen,fine-tuné + secours,135 8168,135 988,False,True,0.42857142857142855
+59.jpg,net,couleur,127 2251,27 3 72250,False,False,0.5714285714285714
+59.jpg,net,gris,127 2251,27 225,False,True,0.2857142857142857
+59.jpg,net,binaire,127 2251,7 20,False,False,0.7142857142857143
+59.jpg,net,netteté,127 2251,127 2250,False,True,0.14285714285714285
+59.jpg,net,fine-tuné,127 2251,127 35291,False,False,0.42857142857142855
+59.jpg,net,fine-tuné + secours,127 2251,127 35291,False,False,0.42857142857142855
+59.jpg,flou moyen,couleur,127 2251,7 250,False,False,0.5714285714285714
+59.jpg,flou moyen,gris,127 2251,24,False,False,0.8571428571428571
+59.jpg,flou moyen,binaire,127 2251,2 5,False,False,0.7142857142857143
+59.jpg,flou moyen,netteté,127 2251,022250,False,False,0.42857142857142855
+59.jpg,flou moyen,fine-tuné,127 2251,127 35293,False,False,0.5714285714285714
+59.jpg,flou moyen,fine-tuné + secours,127 2251,127 35293,False,False,0.5714285714285714
+6.jpg,net,couleur,133 6565,133 65 65,False,False,0.0
+6.jpg,net,gris,133 6565,1133 65 65,False,False,0.14285714285714285
+6.jpg,net,binaire,133 6565,133 65 65,False,False,0.0
+6.jpg,net,netteté,133 6565,133 65 65,False,False,0.0
+6.jpg,net,fine-tuné,133 6565,13253,False,False,0.5714285714285714
+6.jpg,net,fine-tuné + secours,133 6565,133 65 65,False,False,0.0
+6.jpg,flou moyen,couleur,133 6565,133 65 65,False,False,0.0
+6.jpg,flou moyen,gris,133 6565,033 6565,False,True,0.14285714285714285
+6.jpg,flou moyen,binaire,133 6565,3 05 65,False,False,0.42857142857142855
+6.jpg,flou moyen,netteté,133 6565,133 65 65,False,False,0.0
+6.jpg,flou moyen,fine-tuné,133 6565,173 856,False,True,0.42857142857142855
+6.jpg,flou moyen,fine-tuné + secours,133 6565,173 856,False,True,0.42857142857142855
+60.jpg,net,couleur,173 5768,173 5768,True,True,0.0
+60.jpg,net,gris,173 5768,173 5768,True,True,0.0
+60.jpg,net,binaire,173 5768,173 577,False,True,0.2857142857142857
+60.jpg,net,netteté,173 5768,1733 5768,False,False,0.14285714285714285
+60.jpg,net,fine-tuné,173 5768,173,False,False,0.5714285714285714
+60.jpg,net,fine-tuné + secours,173 5768,173 5768,True,True,0.0
+60.jpg,flou moyen,couleur,173 5768,1,False,False,0.8571428571428571
+60.jpg,flou moyen,gris,173 5768,,False,False,1.0
+60.jpg,flou moyen,binaire,173 5768,161 0,False,False,0.8571428571428571
+60.jpg,flou moyen,netteté,173 5768,2,False,False,1.0
+60.jpg,flou moyen,fine-tuné,173 5768,17,False,False,0.7142857142857143
+60.jpg,flou moyen,fine-tuné + secours,173 5768,17,False,False,0.7142857142857143
+61.jpg,net,couleur,156 2208,15 2208,False,True,0.14285714285714285
+61.jpg,net,gris,156 2208,16 52208,False,False,0.2857142857142857
+61.jpg,net,binaire,156 2208,,False,False,1.0
+61.jpg,net,netteté,156 2208,155 2208,False,True,0.14285714285714285
+61.jpg,net,fine-tuné,156 2208,15 1898,False,True,0.5714285714285714
+61.jpg,net,fine-tuné + secours,156 2208,15 1898,False,True,0.5714285714285714
+61.jpg,flou moyen,couleur,156 2208,,False,False,1.0
+61.jpg,flou moyen,gris,156 2208,,False,False,1.0
+61.jpg,flou moyen,binaire,156 2208,,False,False,1.0
+61.jpg,flou moyen,netteté,156 2208,,False,False,1.0
+61.jpg,flou moyen,fine-tuné,156 2208,8,False,False,0.8571428571428571
+61.jpg,flou moyen,fine-tuné + secours,156 2208,8,False,False,0.8571428571428571
+62.jpg,net,couleur,152 1725,1 2 725,False,False,0.2857142857142857
+62.jpg,net,gris,152 1725,65 88,False,False,0.8571428571428571
+62.jpg,net,binaire,152 1725,1 2 965,False,False,0.5714285714285714
+62.jpg,net,netteté,152 1725,8 888,False,False,1.0
+62.jpg,net,fine-tuné,152 1725,152 7252,False,True,0.2857142857142857
+62.jpg,net,fine-tuné + secours,152 1725,152 7252,False,True,0.2857142857142857
+62.jpg,flou moyen,couleur,152 1725,1,False,False,0.8571428571428571
+62.jpg,flou moyen,gris,152 1725,,False,False,1.0
+62.jpg,flou moyen,binaire,152 1725,,False,False,1.0
+62.jpg,flou moyen,netteté,152 1725,1 1,False,False,0.7142857142857143
+62.jpg,flou moyen,fine-tuné,152 1725,1,False,False,0.8571428571428571
+62.jpg,flou moyen,fine-tuné + secours,152 1725,1,False,False,0.8571428571428571
+63.jpg,net,couleur,117 2343,117 23 3,False,False,0.14285714285714285
+63.jpg,net,gris,117 2343,1 7 2345,False,False,0.2857142857142857
+63.jpg,net,binaire,117 2343,117 23,False,False,0.2857142857142857
+63.jpg,net,netteté,117 2343,117 23 3,False,False,0.14285714285714285
+63.jpg,net,fine-tuné,117 2343,11,False,False,0.7142857142857143
+63.jpg,net,fine-tuné + secours,117 2343,11,False,False,0.7142857142857143
+63.jpg,flou moyen,couleur,117 2343,117 23,False,False,0.2857142857142857
+63.jpg,flou moyen,gris,117 2343,213,False,False,0.7142857142857143
+63.jpg,flou moyen,binaire,117 2343,17 2 3,False,False,0.42857142857142855
+63.jpg,flou moyen,netteté,117 2343,333,False,False,0.7142857142857143
+63.jpg,flou moyen,fine-tuné,117 2343,11,False,False,0.7142857142857143
+63.jpg,flou moyen,fine-tuné + secours,117 2343,11,False,False,0.7142857142857143
+64.jpg,net,couleur,126 5533,126 5573,False,True,0.14285714285714285
+64.jpg,net,gris,126 5533,12,False,False,0.7142857142857143
+64.jpg,net,binaire,126 5533,125 5533,False,True,0.14285714285714285
+64.jpg,net,netteté,126 5533,120 5573,False,True,0.2857142857142857
+64.jpg,net,fine-tuné,126 5533,126 8593,False,True,0.2857142857142857
+64.jpg,net,fine-tuné + secours,126 5533,126 8593,False,True,0.2857142857142857
+64.jpg,flou moyen,couleur,126 5533,26 5555,False,True,0.42857142857142855
+64.jpg,flou moyen,gris,126 5533,1 5 550,False,False,0.5714285714285714
+64.jpg,flou moyen,binaire,126 5533,,False,False,1.0
+64.jpg,flou moyen,netteté,126 5533,26 5555,False,True,0.42857142857142855
+64.jpg,flou moyen,fine-tuné,126 5533,126 9359,False,True,0.5714285714285714
+64.jpg,flou moyen,fine-tuné + secours,126 5533,126 9359,False,True,0.5714285714285714
+65.jpg,net,couleur,133 9789,133 9789,True,True,0.0
+65.jpg,net,gris,133 9789,133 9789,True,True,0.0
+65.jpg,net,binaire,133 9789,133 9789,True,True,0.0
+65.jpg,net,netteté,133 9789,133 9789,True,True,0.0
+65.jpg,net,fine-tuné,133 9789,133 983,False,True,0.2857142857142857
+65.jpg,net,fine-tuné + secours,133 9789,133 983,False,True,0.2857142857142857
+65.jpg,flou moyen,couleur,133 9789,339789,False,False,0.14285714285714285
+65.jpg,flou moyen,gris,133 9789,33 9789,False,True,0.14285714285714285
+65.jpg,flou moyen,binaire,133 9789,133 9789,True,True,0.0
+65.jpg,flou moyen,netteté,133 9789,33 9789,False,True,0.14285714285714285
+65.jpg,flou moyen,fine-tuné,133 9789,133,False,False,0.5714285714285714
+65.jpg,flou moyen,fine-tuné + secours,133 9789,133,False,False,0.5714285714285714
+66.jpg,net,couleur,169 3476,169 3476,True,True,0.0
+66.jpg,net,gris,169 3476,1169 3470,False,False,0.2857142857142857
+66.jpg,net,binaire,169 3476,159 3475,False,True,0.2857142857142857
+66.jpg,net,netteté,169 3476,1169 3476,False,False,0.14285714285714285
+66.jpg,net,fine-tuné,169 3476,168,False,False,0.7142857142857143
+66.jpg,net,fine-tuné + secours,169 3476,169 3476,True,True,0.0
+66.jpg,flou moyen,couleur,169 3476,1 62 06 9,False,False,0.7142857142857143
+66.jpg,flou moyen,gris,169 3476,1 9 76,False,False,0.42857142857142855
+66.jpg,flou moyen,binaire,169 3476,0 1 9 0 6 6 3,False,False,0.8571428571428571
+66.jpg,flou moyen,netteté,169 3476,0 9 0506764,False,False,1.0
+66.jpg,flou moyen,fine-tuné,169 3476,168 666,False,True,0.5714285714285714
+66.jpg,flou moyen,fine-tuné + secours,169 3476,168 666,False,True,0.5714285714285714
+67.jpg,net,couleur,109 6940,159375,False,False,0.7142857142857143
+67.jpg,net,gris,109 6940,153 80,False,False,0.7142857142857143
+67.jpg,net,binaire,109 6940,109 0,False,False,0.42857142857142855
+67.jpg,net,netteté,109 6940,10,False,False,0.7142857142857143
+67.jpg,net,fine-tuné,109 6940,10 990,False,True,0.2857142857142857
+67.jpg,net,fine-tuné + secours,109 6940,10 990,False,True,0.2857142857142857
+67.jpg,flou moyen,couleur,109 6940,,False,False,1.0
+67.jpg,flou moyen,gris,109 6940,,False,False,1.0
+67.jpg,flou moyen,binaire,109 6940,,False,False,1.0
+67.jpg,flou moyen,netteté,109 6940,,False,False,1.0
+67.jpg,flou moyen,fine-tuné,109 6940,12,False,False,0.8571428571428571
+67.jpg,flou moyen,fine-tuné + secours,109 6940,12,False,False,0.8571428571428571
+68.jpg,net,couleur,190 1250,190 1250,True,True,0.0
+68.jpg,net,gris,190 1250,190 1250,True,True,0.0
+68.jpg,net,binaire,190 1250,190 1250,True,True,0.0
+68.jpg,net,netteté,190 1250,190 1250,True,True,0.0
+68.jpg,net,fine-tuné,190 1250,190 59,False,False,0.42857142857142855
+68.jpg,net,fine-tuné + secours,190 1250,190 1250,True,True,0.0
+68.jpg,flou moyen,couleur,190 1250,190 1250,True,True,0.0
+68.jpg,flou moyen,gris,190 1250,190 2 1250,False,False,0.14285714285714285
+68.jpg,flou moyen,binaire,190 1250,19 1 0,False,False,0.42857142857142855
+68.jpg,flou moyen,netteté,190 1250,190 1250,True,True,0.0
+68.jpg,flou moyen,fine-tuné,190 1250,1890 3950,False,False,0.42857142857142855
+68.jpg,flou moyen,fine-tuné + secours,190 1250,190 1250,True,True,0.0
+69.jpg,net,couleur,103 6940,103 6940,True,True,0.0
+69.jpg,net,gris,103 6940,103 59 5,False,False,0.42857142857142855
+69.jpg,net,binaire,103 6940,103 590,False,True,0.2857142857142857
+69.jpg,net,netteté,103 6940,103 6940,True,True,0.0
+69.jpg,net,fine-tuné,103 6940,10 9683,False,True,0.5714285714285714
+69.jpg,net,fine-tuné + secours,103 6940,10 9683,False,True,0.5714285714285714
+69.jpg,flou moyen,couleur,103 6940,0,False,False,0.8571428571428571
+69.jpg,flou moyen,gris,103 6940,0,False,False,0.8571428571428571
+69.jpg,flou moyen,binaire,103 6940,,False,False,1.0
+69.jpg,flou moyen,netteté,103 6940,0,False,False,0.8571428571428571
+69.jpg,flou moyen,fine-tuné,103 6940,109 9953,False,True,0.5714285714285714
+69.jpg,flou moyen,fine-tuné + secours,103 6940,109 9953,False,True,0.5714285714285714
+7.jpg,net,couleur,166 9247,166 9247,True,True,0.0
+7.jpg,net,gris,166 9247,166 9247,True,True,0.0
+7.jpg,net,binaire,166 9247,166 9247,True,True,0.0
+7.jpg,net,netteté,166 9247,166 9247,True,True,0.0
+7.jpg,net,fine-tuné,166 9247,166 997,False,True,0.2857142857142857
+7.jpg,net,fine-tuné + secours,166 9247,166 997,False,True,0.2857142857142857
+7.jpg,flou moyen,couleur,166 9247,16633921,False,False,0.5714285714285714
+7.jpg,flou moyen,gris,166 9247,166921,False,False,0.2857142857142857
+7.jpg,flou moyen,binaire,166 9247,1 2 92,False,False,0.5714285714285714
+7.jpg,flou moyen,netteté,166 9247,16633921,False,False,0.5714285714285714
+7.jpg,flou moyen,fine-tuné,166 9247,166 392,False,True,0.42857142857142855
+7.jpg,flou moyen,fine-tuné + secours,166 9247,166 392,False,True,0.42857142857142855
+70.jpg,net,couleur,163 2542,163 2542,True,True,0.0
+70.jpg,net,gris,163 2542,163 2542,True,True,0.0
+70.jpg,net,binaire,163 2542,163 253,False,True,0.2857142857142857
+70.jpg,net,netteté,163 2542,163 2542,True,True,0.0
+70.jpg,net,fine-tuné,163 2542,166,False,False,0.7142857142857143
+70.jpg,net,fine-tuné + secours,163 2542,163 2542,True,True,0.0
+70.jpg,flou moyen,couleur,163 2542,,False,False,1.0
+70.jpg,flou moyen,gris,163 2542,,False,False,1.0
+70.jpg,flou moyen,binaire,163 2542,,False,False,1.0
+70.jpg,flou moyen,netteté,163 2542,,False,False,1.0
+70.jpg,flou moyen,fine-tuné,163 2542,1204 86766,False,False,1.1428571428571428
+70.jpg,flou moyen,fine-tuné + secours,163 2542,124 6,False,False,0.5714285714285714
+71.jpg,net,couleur,145 6431,145 6431,True,True,0.0
+71.jpg,net,gris,145 6431,145 6431,True,True,0.0
+71.jpg,net,binaire,145 6431,705 6431,False,True,0.2857142857142857
+71.jpg,net,netteté,145 6431,145 6431,True,True,0.0
+71.jpg,net,fine-tuné,145 6431,145 943,False,True,0.2857142857142857
+71.jpg,net,fine-tuné + secours,145 6431,145 943,False,True,0.2857142857142857
+71.jpg,flou moyen,couleur,145 6431,753673,False,False,0.7142857142857143
+71.jpg,flou moyen,gris,145 6431,9586 31,False,False,0.5714285714285714
+71.jpg,flou moyen,binaire,145 6431,75643,False,False,0.42857142857142855
+71.jpg,flou moyen,netteté,145 6431,7536731,False,False,0.5714285714285714
+71.jpg,flou moyen,fine-tuné,145 6431,145 993,False,True,0.42857142857142855
+71.jpg,flou moyen,fine-tuné + secours,145 6431,145 993,False,True,0.42857142857142855
+72.jpg,net,couleur,107 5411,15 5411,False,True,0.2857142857142857
+72.jpg,net,gris,107 5411,7 571,False,False,0.5714285714285714
+72.jpg,net,binaire,107 5411,95 0 541 2,False,False,0.5714285714285714
+72.jpg,net,netteté,107 5411,15 5412,False,True,0.42857142857142855
+72.jpg,net,fine-tuné,107 5411,10 593,False,True,0.5714285714285714
+72.jpg,net,fine-tuné + secours,107 5411,10 593,False,True,0.5714285714285714
+72.jpg,flou moyen,couleur,107 5411,1 11,False,False,0.5714285714285714
+72.jpg,flou moyen,gris,107 5411,8 1,False,False,0.8571428571428571
+72.jpg,flou moyen,binaire,107 5411,8 12,False,False,0.8571428571428571
+72.jpg,flou moyen,netteté,107 5411,11 11,False,False,0.5714285714285714
+72.jpg,flou moyen,fine-tuné,107 5411,10,False,False,0.7142857142857143
+72.jpg,flou moyen,fine-tuné + secours,107 5411,10,False,False,0.7142857142857143
+73.jpg,net,couleur,159 3517,159 3517,True,True,0.0
+73.jpg,net,gris,159 3517,9 3517,False,False,0.2857142857142857
+73.jpg,net,binaire,159 3517,58 3517,False,True,0.2857142857142857
+73.jpg,net,netteté,159 3517,159 3517,True,True,0.0
+73.jpg,net,fine-tuné,159 3517,153 953,False,True,0.5714285714285714
+73.jpg,net,fine-tuné + secours,159 3517,153 953,False,True,0.5714285714285714
+73.jpg,flou moyen,couleur,159 3517,9 357,False,False,0.42857142857142855
+73.jpg,flou moyen,gris,159 3517,7 15,False,False,0.8571428571428571
+73.jpg,flou moyen,binaire,159 3517,,False,False,1.0
+73.jpg,flou moyen,netteté,159 3517,9 157,False,False,0.5714285714285714
+73.jpg,flou moyen,fine-tuné,159 3517,158 953,False,True,0.5714285714285714
+73.jpg,flou moyen,fine-tuné + secours,159 3517,158 953,False,True,0.5714285714285714
+74.jpg,net,couleur,171 7264,571 7264,False,True,0.14285714285714285
+74.jpg,net,gris,171 7264,1713 727,False,False,0.42857142857142855
+74.jpg,net,binaire,171 7264,17 7264,False,True,0.14285714285714285
+74.jpg,net,netteté,171 7264,7 7264,False,False,0.2857142857142857
+74.jpg,net,fine-tuné,171 7264,171 6634,False,True,0.42857142857142855
+74.jpg,net,fine-tuné + secours,171 7264,171 6634,False,True,0.42857142857142855
+74.jpg,flou moyen,couleur,171 7264,571 17267,False,False,0.42857142857142855
+74.jpg,flou moyen,gris,171 7264,571 7267,False,True,0.2857142857142857
+74.jpg,flou moyen,binaire,171 7264,773,False,False,0.7142857142857143
+74.jpg,flou moyen,netteté,171 7264,571 17267,False,False,0.42857142857142855
+74.jpg,flou moyen,fine-tuné,171 7264,171 6674,False,True,0.42857142857142855
+74.jpg,flou moyen,fine-tuné + secours,171 7264,171 6674,False,True,0.42857142857142855
+75.jpg,net,couleur,167 2939,167 2933,False,True,0.14285714285714285
+75.jpg,net,gris,167 2939,157 1 2939,False,False,0.2857142857142857
+75.jpg,net,binaire,167 2939,167 2933,False,True,0.14285714285714285
+75.jpg,net,netteté,167 2939,157 2939,False,True,0.14285714285714285
+75.jpg,net,fine-tuné,167 2939,161 1883,False,True,0.7142857142857143
+75.jpg,net,fine-tuné + secours,167 2939,161 1883,False,True,0.7142857142857143
+75.jpg,flou moyen,couleur,167 2939,05,False,False,1.0
+75.jpg,flou moyen,gris,167 2939,9 8,False,False,0.8571428571428571
+75.jpg,flou moyen,binaire,167 2939,,False,False,1.0
+75.jpg,flou moyen,netteté,167 2939,5,False,False,1.0
+75.jpg,flou moyen,fine-tuné,167 2939,161 9859,False,True,0.5714285714285714
+75.jpg,flou moyen,fine-tuné + secours,167 2939,161 9859,False,True,0.5714285714285714
+76.jpg,net,couleur,114 4726,1720,False,False,0.5714285714285714
+76.jpg,net,gris,114 4726,8 077,False,False,0.8571428571428571
+76.jpg,net,binaire,114 4726,,False,False,1.0
+76.jpg,net,netteté,114 4726,77 0,False,False,0.8571428571428571
+76.jpg,net,fine-tuné,114 4726,14 8469,False,True,0.7142857142857143
+76.jpg,net,fine-tuné + secours,114 4726,14 8469,False,True,0.7142857142857143
+76.jpg,flou moyen,couleur,114 4726,,False,False,1.0
+76.jpg,flou moyen,gris,114 4726,,False,False,1.0
+76.jpg,flou moyen,binaire,114 4726,,False,False,1.0
+76.jpg,flou moyen,netteté,114 4726,,False,False,1.0
+76.jpg,flou moyen,fine-tuné,114 4726,149 3919,False,True,0.8571428571428571
+76.jpg,flou moyen,fine-tuné + secours,114 4726,149 3919,False,True,0.8571428571428571
+77.jpg,net,couleur,126 5833,6 5037,False,False,0.5714285714285714
+77.jpg,net,gris,126 5833,53,False,False,0.7142857142857143
+77.jpg,net,binaire,126 5833,625 5833,False,True,0.2857142857142857
+77.jpg,net,netteté,126 5833,6 5037,False,False,0.5714285714285714
+77.jpg,net,fine-tuné,126 5833,1268,False,False,0.42857142857142855
+77.jpg,net,fine-tuné + secours,126 5833,1268,False,False,0.42857142857142855
+77.jpg,flou moyen,couleur,126 5833,126 5831,False,True,0.14285714285714285
+77.jpg,flou moyen,gris,126 5833,126583,False,False,0.14285714285714285
+77.jpg,flou moyen,binaire,126 5833,1 3 2,False,False,0.7142857142857143
+77.jpg,flou moyen,netteté,126 5833,126 5833,True,True,0.0
+77.jpg,flou moyen,fine-tuné,126 5833,126888,False,False,0.42857142857142855
+77.jpg,flou moyen,fine-tuné + secours,126 5833,126 5831,False,True,0.14285714285714285
+78.jpg,net,couleur,140 2205,140 2205,True,True,0.0
+78.jpg,net,gris,140 2205,70 2205,False,True,0.2857142857142857
+78.jpg,net,binaire,140 2205,140 2205,True,True,0.0
+78.jpg,net,netteté,140 2205,140 2205,True,True,0.0
+78.jpg,net,fine-tuné,140 2205,1409040,False,False,0.5714285714285714
+78.jpg,net,fine-tuné + secours,140 2205,140 2205,True,True,0.0
+78.jpg,flou moyen,couleur,140 2205,1403 2205,False,False,0.14285714285714285
+78.jpg,flou moyen,gris,140 2205,40392205,False,False,0.42857142857142855
+78.jpg,flou moyen,binaire,140 2205,0 7,False,False,0.8571428571428571
+78.jpg,flou moyen,netteté,140 2205,14033 2205,False,False,0.2857142857142857
+78.jpg,flou moyen,fine-tuné,140 2205,1409006,False,False,0.42857142857142855
+78.jpg,flou moyen,fine-tuné + secours,140 2205,1409006,False,False,0.42857142857142855
+79.jpg,net,couleur,158 4516,158 4516,True,True,0.0
+79.jpg,net,gris,158 4516,158 1516,False,True,0.14285714285714285
+79.jpg,net,binaire,158 4516,158 4516,True,True,0.0
+79.jpg,net,netteté,158 4516,158 4516,True,True,0.0
+79.jpg,net,fine-tuné,158 4516,158 966,False,True,0.42857142857142855
+79.jpg,net,fine-tuné + secours,158 4516,158 966,False,True,0.42857142857142855
+79.jpg,flou moyen,couleur,158 4516,58 3506,False,True,0.42857142857142855
+79.jpg,flou moyen,gris,158 4516,805 6,False,False,0.5714285714285714
+79.jpg,flou moyen,binaire,158 4516,0510,False,False,0.7142857142857143
+79.jpg,flou moyen,netteté,158 4516,58 3 516,False,False,0.2857142857142857
+79.jpg,flou moyen,fine-tuné,158 4516,158 66,False,False,0.42857142857142855
+79.jpg,flou moyen,fine-tuné + secours,158 4516,58 3506,False,True,0.42857142857142855
+8.jpg,net,couleur,119 6594,119 6594,True,True,0.0
+8.jpg,net,gris,119 6594,119 6594,True,True,0.0
+8.jpg,net,binaire,119 6594,019 9,False,False,0.5714285714285714
+8.jpg,net,netteté,119 6594,119 659,False,True,0.14285714285714285
+8.jpg,net,fine-tuné,119 6594,138,False,False,0.8571428571428571
+8.jpg,net,fine-tuné + secours,119 6594,119 6594,True,True,0.0
+8.jpg,flou moyen,couleur,119 6594,1 659,False,False,0.42857142857142855
+8.jpg,flou moyen,gris,119 6594,9 699,False,False,0.5714285714285714
+8.jpg,flou moyen,binaire,119 6594,,False,False,1.0
+8.jpg,flou moyen,netteté,119 6594,19 659,False,True,0.2857142857142857
+8.jpg,flou moyen,fine-tuné,119 6594,18 9653,False,True,0.42857142857142855
+8.jpg,flou moyen,fine-tuné + secours,119 6594,18 9653,False,True,0.42857142857142855
+80.jpg,net,couleur,163 2542,163 2542,True,True,0.0
+80.jpg,net,gris,163 2542,163 2542,True,True,0.0
+80.jpg,net,binaire,163 2542,163 2542,True,True,0.0
+80.jpg,net,netteté,163 2542,163 2542,True,True,0.0
+80.jpg,net,fine-tuné,163 2542,1633,False,False,0.5714285714285714
+80.jpg,net,fine-tuné + secours,163 2542,163 2542,True,True,0.0
+80.jpg,flou moyen,couleur,163 2542,1212,False,False,0.5714285714285714
+80.jpg,flou moyen,gris,163 2542,5 2,False,False,0.7142857142857143
+80.jpg,flou moyen,binaire,163 2542,,False,False,1.0
+80.jpg,flou moyen,netteté,163 2542,73232,False,False,0.5714285714285714
+80.jpg,flou moyen,fine-tuné,163 2542,16353,False,False,0.42857142857142855
+80.jpg,flou moyen,fine-tuné + secours,163 2542,1633,False,False,0.5714285714285714
+81.jpg,net,couleur,109 87,109 87,True,False,0.0
+81.jpg,net,gris,109 87,109 87,True,False,0.0
+81.jpg,net,binaire,109 87,109 87,True,False,0.0
+81.jpg,net,netteté,109 87,109 87,True,False,0.0
+81.jpg,net,fine-tuné,109 87,109 9868,False,True,0.6
+81.jpg,net,fine-tuné + secours,109 87,109 9868,False,True,0.6
+81.jpg,flou moyen,couleur,109 87,109 8,False,False,0.2
+81.jpg,flou moyen,gris,109 87,109 87,True,False,0.0
+81.jpg,flou moyen,binaire,109 87,,False,False,1.0
+81.jpg,flou moyen,netteté,109 87,109 87,True,False,0.0
+81.jpg,flou moyen,fine-tuné,109 87,10 98,False,False,0.2
+81.jpg,flou moyen,fine-tuné + secours,109 87,10 988,False,True,0.2
+82.jpg,net,couleur,182 1400,182 1455,False,True,0.2857142857142857
+82.jpg,net,gris,182 1400,102 54,False,False,0.5714285714285714
+82.jpg,net,binaire,182 1400,182 14 0,False,False,0.14285714285714285
+82.jpg,net,netteté,182 1400,182 1455,False,True,0.2857142857142857
+82.jpg,net,fine-tuné,182 1400,182 990,False,True,0.42857142857142855
+82.jpg,net,fine-tuné + secours,182 1400,182 990,False,True,0.42857142857142855
+82.jpg,flou moyen,couleur,182 1400,82 8,False,False,0.7142857142857143
+82.jpg,flou moyen,gris,182 1400,3,False,False,1.0
+82.jpg,flou moyen,binaire,182 1400,72,False,False,0.8571428571428571
+82.jpg,flou moyen,netteté,182 1400,82 80,False,False,0.5714285714285714
+82.jpg,flou moyen,fine-tuné,182 1400,16,False,False,0.8571428571428571
+82.jpg,flou moyen,fine-tuné + secours,182 1400,18,False,False,0.7142857142857143
+83.jpg,net,couleur,192 4620,192 4620,True,True,0.0
+83.jpg,net,gris,192 4620,192 4520,False,True,0.14285714285714285
+83.jpg,net,binaire,192 4620,192 4620,True,True,0.0
+83.jpg,net,netteté,192 4620,192 4520,False,True,0.14285714285714285
+83.jpg,net,fine-tuné,192 4620,126,False,False,0.5714285714285714
+83.jpg,net,fine-tuné + secours,192 4620,192 4620,True,True,0.0
+83.jpg,flou moyen,couleur,192 4620,093 620,False,True,0.42857142857142855
+83.jpg,flou moyen,gris,192 4620,193 620,False,True,0.2857142857142857
+83.jpg,flou moyen,binaire,192 4620,,False,False,1.0
+83.jpg,flou moyen,netteté,192 4620,093 620,False,True,0.42857142857142855
+83.jpg,flou moyen,fine-tuné,192 4620,193 286,False,True,0.5714285714285714
+83.jpg,flou moyen,fine-tuné + secours,192 4620,193 286,False,True,0.5714285714285714
+84.jpg,net,couleur,103 1827,53 1527,False,True,0.42857142857142855
+84.jpg,net,gris,103 1827,53 5,False,False,0.8571428571428571
+84.jpg,net,binaire,103 1827,03 1027,False,True,0.2857142857142857
+84.jpg,net,netteté,103 1827,153 5 7,False,False,0.5714285714285714
+84.jpg,net,fine-tuné,103 1827,103 37878,False,False,0.5714285714285714
+84.jpg,net,fine-tuné + secours,103 1827,53 1527,False,True,0.42857142857142855
+84.jpg,flou moyen,couleur,103 1827,7 07,False,False,0.7142857142857143
+84.jpg,flou moyen,gris,103 1827,5 7 57,False,False,0.8571428571428571
+84.jpg,flou moyen,binaire,103 1827,,False,False,1.0
+84.jpg,flou moyen,netteté,103 1827,5 7,False,False,0.8571428571428571
+84.jpg,flou moyen,fine-tuné,103 1827,10 878,False,True,0.5714285714285714
+84.jpg,flou moyen,fine-tuné + secours,103 1827,10 878,False,True,0.5714285714285714
+85.jpg,net,couleur,128 1964,128 0,False,False,0.5714285714285714
+85.jpg,net,gris,128 1964,0,False,False,1.0
+85.jpg,net,binaire,128 1964,53495,False,False,0.8571428571428571
+85.jpg,net,netteté,128 1964,1 5,False,False,0.8571428571428571
+85.jpg,net,fine-tuné,128 1964,1286,False,False,0.42857142857142855
+85.jpg,net,fine-tuné + secours,128 1964,1286,False,False,0.42857142857142855
+85.jpg,flou moyen,couleur,128 1964,,False,False,1.0
+85.jpg,flou moyen,gris,128 1964,,False,False,1.0
+85.jpg,flou moyen,binaire,128 1964,,False,False,1.0
+85.jpg,flou moyen,netteté,128 1964,,False,False,1.0
+85.jpg,flou moyen,fine-tuné,128 1964,128,False,False,0.5714285714285714
+85.jpg,flou moyen,fine-tuné + secours,128 1964,128,False,False,0.5714285714285714
+86.jpg,net,couleur,126 4586,12 4586,False,True,0.14285714285714285
+86.jpg,net,gris,126 4586,128 4586,False,True,0.14285714285714285
+86.jpg,net,binaire,126 4586,126 4586,True,True,0.0
+86.jpg,net,netteté,126 4586,12 4586,False,True,0.14285714285714285
+86.jpg,net,fine-tuné,126 4586,126 8658,False,True,0.42857142857142855
+86.jpg,net,fine-tuné + secours,126 4586,126 8658,False,True,0.42857142857142855
+86.jpg,flou moyen,couleur,126 4586,026 4586,False,True,0.14285714285714285
+86.jpg,flou moyen,gris,126 4586,126 0586,False,True,0.14285714285714285
+86.jpg,flou moyen,binaire,126 4586,1 3,False,False,0.8571428571428571
+86.jpg,flou moyen,netteté,126 4586,126 4588,False,True,0.14285714285714285
+86.jpg,flou moyen,fine-tuné,126 4586,126 8658,False,True,0.42857142857142855
+86.jpg,flou moyen,fine-tuné + secours,126 4586,126 8658,False,True,0.42857142857142855
+87.jpg,net,couleur,98 347,98 1,False,False,0.6
+87.jpg,net,gris,98 347,90 31,False,False,0.6
+87.jpg,net,binaire,98 347,90 5,False,False,0.8
+87.jpg,net,netteté,98 347,98,False,False,0.6
+87.jpg,net,fine-tuné,98 347,98 1374,False,True,0.6
+87.jpg,net,fine-tuné + secours,98 347,98 1374,False,True,0.6
+87.jpg,flou moyen,couleur,98 347,90,False,False,0.8
+87.jpg,flou moyen,gris,98 347,9,False,False,0.8
+87.jpg,flou moyen,binaire,98 347,,False,False,1.0
+87.jpg,flou moyen,netteté,98 347,9 1,False,False,0.8
+87.jpg,flou moyen,fine-tuné,98 347,9,False,False,0.8
+87.jpg,flou moyen,fine-tuné + secours,98 347,9,False,False,0.8
+88.jpg,net,couleur,134 892,134 892,True,True,0.0
+88.jpg,net,gris,134 892,134 0992,False,True,0.3333333333333333
+88.jpg,net,binaire,134 892,134 892,True,True,0.0
+88.jpg,net,netteté,134 892,13 0 892,False,False,0.16666666666666666
+88.jpg,net,fine-tuné,134 892,13,False,False,0.6666666666666666
+88.jpg,net,fine-tuné + secours,134 892,134 892,True,True,0.0
+88.jpg,flou moyen,couleur,134 892,1 892,False,False,0.3333333333333333
+88.jpg,flou moyen,gris,134 892,13 892,False,True,0.16666666666666666
+88.jpg,flou moyen,binaire,134 892,002,False,False,0.8333333333333334
+88.jpg,flou moyen,netteté,134 892,13 892,False,True,0.16666666666666666
+88.jpg,flou moyen,fine-tuné,134 892,13,False,False,0.6666666666666666
+88.jpg,flou moyen,fine-tuné + secours,134 892,13,False,False,0.6666666666666666
+89.jpg,net,couleur,126 8991,126 899,False,True,0.14285714285714285
+89.jpg,net,gris,126 8991,126 899,False,True,0.14285714285714285
+89.jpg,net,binaire,126 8991,126 899,False,True,0.14285714285714285
+89.jpg,net,netteté,126 8991,26 899,False,True,0.2857142857142857
+89.jpg,net,fine-tuné,126 8991,126 938982,False,False,0.5714285714285714
+89.jpg,net,fine-tuné + secours,126 8991,126 5392,False,True,0.42857142857142855
+89.jpg,flou moyen,couleur,126 8991,02638991,False,False,0.2857142857142857
+89.jpg,flou moyen,gris,126 8991,26 899,False,True,0.2857142857142857
+89.jpg,flou moyen,binaire,126 8991,25 899,False,True,0.42857142857142855
+89.jpg,flou moyen,netteté,126 8991,0263 899,False,False,0.42857142857142855
+89.jpg,flou moyen,fine-tuné,126 8991,126 590,False,True,0.42857142857142855
+89.jpg,flou moyen,fine-tuné + secours,126 8991,126 590,False,True,0.42857142857142855
+9.jpg,net,couleur,186 248,105 245,False,True,0.5
+9.jpg,net,gris,186 248,015 55,False,False,1.0
+9.jpg,net,binaire,186 248,655 25,False,False,0.8333333333333334
+9.jpg,net,netteté,186 248,0155 575,False,False,1.0
+9.jpg,net,fine-tuné,186 248,186 9449,False,True,0.5
+9.jpg,net,fine-tuné + secours,186 248,186 9449,False,True,0.5
+9.jpg,flou moyen,couleur,186 248,186 2 8,False,False,0.16666666666666666
+9.jpg,flou moyen,gris,186 248,10 2 8,False,False,0.5
+9.jpg,flou moyen,binaire,186 248,3,False,False,1.0
+9.jpg,flou moyen,netteté,186 248,186 248,True,True,0.0
+9.jpg,flou moyen,fine-tuné,186 248,186 848,False,True,0.16666666666666666
+9.jpg,flou moyen,fine-tuné + secours,186 248,186 848,False,True,0.16666666666666666
+90.jpg,net,couleur,179 656,179 656,True,True,0.0
+90.jpg,net,gris,179 656,179 656,True,True,0.0
+90.jpg,net,binaire,179 656,17 056,False,True,0.3333333333333333
+90.jpg,net,netteté,179 656,179 656,True,True,0.0
+90.jpg,net,fine-tuné,179 656,121 3866,False,True,0.8333333333333334
+90.jpg,net,fine-tuné + secours,179 656,121 3866,False,True,0.8333333333333334
+90.jpg,flou moyen,couleur,179 656,,False,False,1.0
+90.jpg,flou moyen,gris,179 656,,False,False,1.0
+90.jpg,flou moyen,binaire,179 656,,False,False,1.0
+90.jpg,flou moyen,netteté,179 656,,False,False,1.0
+90.jpg,flou moyen,fine-tuné,179 656,173 349,False,True,0.6666666666666666
+90.jpg,flou moyen,fine-tuné + secours,179 656,173 349,False,True,0.6666666666666666
+91.jpg,net,couleur,192 4651,9 55,False,False,0.7142857142857143
+91.jpg,net,gris,192 4651,15,False,False,0.7142857142857143
+91.jpg,net,binaire,192 4651,,False,False,1.0
+91.jpg,net,netteté,192 4651,13 3757,False,True,0.7142857142857143
+91.jpg,net,fine-tuné,192 4651,182 565,False,True,0.42857142857142855
+91.jpg,net,fine-tuné + secours,192 4651,182 565,False,True,0.42857142857142855
+91.jpg,flou moyen,couleur,192 4651,,False,False,1.0
+91.jpg,flou moyen,gris,192 4651,,False,False,1.0
+91.jpg,flou moyen,binaire,192 4651,,False,False,1.0
+91.jpg,flou moyen,netteté,192 4651,,False,False,1.0
+91.jpg,flou moyen,fine-tuné,192 4651,92 553,False,True,0.5714285714285714
+91.jpg,flou moyen,fine-tuné + secours,192 4651,92 553,False,True,0.5714285714285714
+92.jpg,net,couleur,83 2456,83 2456,True,True,0.0
+92.jpg,net,gris,83 2456,83 2456,True,True,0.0
+92.jpg,net,binaire,83 2456,83 2 56,False,False,0.16666666666666666
+92.jpg,net,netteté,83 2456,83 2456,True,True,0.0
+92.jpg,net,fine-tuné,83 2456,86,False,False,0.6666666666666666
+92.jpg,net,fine-tuné + secours,83 2456,83 2456,True,True,0.0
+92.jpg,flou moyen,couleur,83 2456,81 2 56,False,False,0.3333333333333333
+92.jpg,flou moyen,gris,83 2456,81 2 56,False,False,0.3333333333333333
+92.jpg,flou moyen,binaire,83 2456,,False,False,1.0
+92.jpg,flou moyen,netteté,83 2456,83 2456,True,True,0.0
+92.jpg,flou moyen,fine-tuné,83 2456,83 656,False,True,0.3333333333333333
+92.jpg,flou moyen,fine-tuné + secours,83 2456,83 656,False,True,0.3333333333333333
+93.jpg,net,couleur,107 5411,757 55,False,False,0.7142857142857143
+93.jpg,net,gris,107 5411,557,False,False,0.8571428571428571
+93.jpg,net,binaire,107 5411,350,False,False,0.8571428571428571
+93.jpg,net,netteté,107 5411,857395,False,False,0.8571428571428571
+93.jpg,net,fine-tuné,107 5411,1207 93943,False,False,0.8571428571428571
+93.jpg,net,fine-tuné + secours,107 5411,1207 93943,False,False,0.8571428571428571
+93.jpg,flou moyen,couleur,107 5411,0 5,False,False,0.7142857142857143
+93.jpg,flou moyen,gris,107 5411,0,False,False,0.8571428571428571
+93.jpg,flou moyen,binaire,107 5411,75 55,False,False,0.7142857142857143
+93.jpg,flou moyen,netteté,107 5411,5 8 8,False,False,0.8571428571428571
+93.jpg,flou moyen,fine-tuné,107 5411,102 3403,False,True,0.5714285714285714
+93.jpg,flou moyen,fine-tuné + secours,107 5411,102 3403,False,True,0.5714285714285714
+94.jpg,net,couleur,174 6171,6171 174 3,False,False,0.7142857142857143
+94.jpg,net,gris,174 6171,6 1 743 3,False,False,0.7142857142857143
+94.jpg,net,binaire,174 6171,6171 174,False,False,0.5714285714285714
+94.jpg,net,netteté,174 6171,61171 171 3,False,False,0.7142857142857143
+94.jpg,net,fine-tuné,174 6171,17,False,False,0.7142857142857143
+94.jpg,net,fine-tuné + secours,174 6171,17,False,False,0.7142857142857143
+94.jpg,flou moyen,couleur,174 6171,361,False,False,0.7142857142857143
+94.jpg,flou moyen,gris,174 6171,136,False,False,0.7142857142857143
+94.jpg,flou moyen,binaire,174 6171,,False,False,1.0
+94.jpg,flou moyen,netteté,174 6171,70 3671,False,True,0.5714285714285714
+94.jpg,flou moyen,fine-tuné,174 6171,1744,False,False,0.5714285714285714
+94.jpg,flou moyen,fine-tuné + secours,174 6171,1744,False,False,0.5714285714285714
+95.jpg,net,couleur,163 2542,163 2512,False,True,0.14285714285714285
+95.jpg,net,gris,163 2542,163 2542,True,True,0.0
+95.jpg,net,binaire,163 2542,63 2,False,False,0.5714285714285714
+95.jpg,net,netteté,163 2542,163 3 2542,False,False,0.14285714285714285
+95.jpg,net,fine-tuné,163 2542,176,False,False,0.8571428571428571
+95.jpg,net,fine-tuné + secours,163 2542,163 2512,False,True,0.14285714285714285
+95.jpg,flou moyen,couleur,163 2542,,False,False,1.0
+95.jpg,flou moyen,gris,163 2542,,False,False,1.0
+95.jpg,flou moyen,binaire,163 2542,,False,False,1.0
+95.jpg,flou moyen,netteté,163 2542,,False,False,1.0
+95.jpg,flou moyen,fine-tuné,163 2542,104 86766,False,False,1.0
+95.jpg,flou moyen,fine-tuné + secours,163 2542,124 66,False,False,0.7142857142857143
+96.jpg,net,couleur,146 1076,146 1076,True,True,0.0
+96.jpg,net,gris,146 1076,146 1076,True,True,0.0
+96.jpg,net,binaire,146 1076,346 1076,False,True,0.14285714285714285
+96.jpg,net,netteté,146 1076,146 1076,True,True,0.0
+96.jpg,net,fine-tuné,146 1076,16 656,False,True,0.5714285714285714
+96.jpg,net,fine-tuné + secours,146 1076,16 656,False,True,0.5714285714285714
+96.jpg,flou moyen,couleur,146 1076,776 1076,False,True,0.2857142857142857
+96.jpg,flou moyen,gris,146 1076,5 1070,False,False,0.5714285714285714
+96.jpg,flou moyen,binaire,146 1076,,False,False,1.0
+96.jpg,flou moyen,netteté,146 1076,200 1076,False,True,0.42857142857142855
+96.jpg,flou moyen,fine-tuné,146 1076,16 6616,False,True,0.5714285714285714
+96.jpg,flou moyen,fine-tuné + secours,146 1076,16 6616,False,True,0.5714285714285714
+97.jpg,net,couleur,158 5802,5,False,False,0.8571428571428571
+97.jpg,net,gris,158 5802,4 55,False,False,0.7142857142857143
+97.jpg,net,binaire,158 5802,,False,False,1.0
+97.jpg,net,netteté,158 5802,8 5,False,False,0.7142857142857143
+97.jpg,net,fine-tuné,158 5802,158 98658,False,False,0.5714285714285714
+97.jpg,net,fine-tuné + secours,158 5802,158 8658,False,True,0.5714285714285714
+97.jpg,flou moyen,couleur,158 5802,7,False,False,1.0
+97.jpg,flou moyen,gris,158 5802,,False,False,1.0
+97.jpg,flou moyen,binaire,158 5802,,False,False,1.0
+97.jpg,flou moyen,netteté,158 5802,57,False,False,0.8571428571428571
+97.jpg,flou moyen,fine-tuné,158 5802,158 98653,False,False,0.5714285714285714
+97.jpg,flou moyen,fine-tuné + secours,158 5802,158 98653,False,False,0.5714285714285714
+98.jpg,net,couleur,162 7180,7,False,False,0.8571428571428571
+98.jpg,net,gris,162 7180,,False,False,1.0
+98.jpg,net,binaire,162 7180,,False,False,1.0
+98.jpg,net,netteté,162 7180,18,False,False,0.7142857142857143
+98.jpg,net,fine-tuné,162 7180,190 930,False,True,0.7142857142857143
+98.jpg,net,fine-tuné + secours,162 7180,190 930,False,True,0.7142857142857143
+98.jpg,flou moyen,couleur,162 7180,,False,False,1.0
+98.jpg,flou moyen,gris,162 7180,,False,False,1.0
+98.jpg,flou moyen,binaire,162 7180,,False,False,1.0
+98.jpg,flou moyen,netteté,162 7180,,False,False,1.0
+98.jpg,flou moyen,fine-tuné,162 7180,180 9349,False,True,0.8571428571428571
+98.jpg,flou moyen,fine-tuné + secours,162 7180,180 9349,False,True,0.8571428571428571
+99.jpg,net,couleur,96 260,96 260,True,True,0.0
+99.jpg,net,gris,96 260,96 260,True,True,0.0
+99.jpg,net,binaire,96 260,96 260,True,True,0.0
+99.jpg,net,netteté,96 260,96 260,True,True,0.0
+99.jpg,net,fine-tuné,96 260,96 3650,False,True,0.4
+99.jpg,net,fine-tuné + secours,96 260,96 3650,False,True,0.4
+99.jpg,flou moyen,couleur,96 260,96 260,True,True,0.0
+99.jpg,flou moyen,gris,96 260,96 260,True,True,0.0
+99.jpg,flou moyen,binaire,96 260,95 380,False,True,0.6
+99.jpg,flou moyen,netteté,96 260,96 260,True,True,0.0
+99.jpg,flou moyen,fine-tuné,96 260,96 9650,False,True,0.4
+99.jpg,flou moyen,fine-tuné + secours,96 260,96 9650,False,True,0.4

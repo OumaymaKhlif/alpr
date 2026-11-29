@@ -21,7 +21,7 @@ class PlateQuality:
                 f"contraste {self.contrast:.0f} | hauteur {self.height}px")
 
 
-def check_plate_quality(crop: np.ndarray, min_sharp: float = 60.0, dark: float = 60.0,
+def check_plate_quality(crop: np.ndarray, min_sharp: float = 200.0, dark: float = 60.0,
                         bright: float = 200.0, min_contrast: float = 25.0) -> PlateQuality:
     gray = cv2.cvtColor(crop, cv2.COLOR_BGR2GRAY)           # niveaux de gris
     h = gray.shape[0]                                        # hauteur d'origine
